@@ -372,3 +372,44 @@ article img {
 		height: 250px;
 	}
 }
+
+
+/* Products page - horizontal product layout */
+.page-id-70 .page-content {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 24px;
+}
+
+/* Keep introductory content full width */
+.page-id-70 .page-content > h1,
+.page-id-70 .page-content > h2,
+.page-id-70 .page-content > p {
+    grid-column: 1 / -1;
+}
+
+/* Product images */
+.page-id-70 .page-content figure {
+    margin: 0 0 15px;
+}
+
+.page-id-70 .page-content figure img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+}
+
+/* Product headings and text */
+.page-id-70 .page-content h3,
+.page-id-70 .page-content p {
+    grid-column: auto;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+    .page-id-70 .page-content {
+        grid-template-columns: 1fr;
+    }
+}
