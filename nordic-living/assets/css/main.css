@@ -419,3 +419,14 @@ article img {
         height: 260px;
     }
 }
+
+
+/* Hover effect - Products */
+.page-id-70 .product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.page-id-70 .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
