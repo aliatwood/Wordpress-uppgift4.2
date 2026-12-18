@@ -564,3 +564,8 @@ article img {
         height: 280px !important;
     }
 }
+
+.page-id-70 .entry-title,
+.page-id-70 .wp-block-post-title {
+    display: none;
+}
