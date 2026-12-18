@@ -97,7 +97,7 @@ main {
 .home-page .hero {
     width: 100%;
     min-height: 550px;
-    padding: 100px 10%;
+    padding: 150px 10% 100px;
     text-align: left;
     background-color: #e9e4da;
 }
@@ -331,7 +331,14 @@ article img {
     margin-top: auto;
     padding: 30px;
     text-align: center;
-    background-color: #deded9;
+    background-color: #343c32;
+    color: #ffffff;
+}
+
+.site-footer p,
+.site-footer a,
+.site-footer h3 {
+    color: #ffffff;
 }
 
 /* =========================================
@@ -545,7 +552,7 @@ body.page-id-70 main.page-content > h1:first-child {
 
     .home-page .hero {
         min-height: auto;
-        padding: 75px 7%;
+        padding: 100px 7% 75px;
     }
 
     .home-page .hero h1 {
