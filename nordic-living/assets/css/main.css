@@ -20,7 +20,7 @@ body {
     flex-direction: column;
     min-height: 100vh;
     font-family: Arial, sans-serif;
-    background-color: #f7f5ef;
+    background-color: #e9e4da;
     color: #333;
     line-height: 1.6;
 }
@@ -99,7 +99,7 @@ main {
     min-height: 550px;
     padding: 100px 10%;
     text-align: left;
-    background-color: #f7f5ef;
+    background-color: #e9e4da;
 }
 
 .home-page .hero .hero-label {
@@ -331,7 +331,7 @@ article img {
     margin-top: auto;
     padding: 30px;
     text-align: center;
-    background-color: #e9e5da;
+    background-color: #deded9;
 }
 
 /* =========================================

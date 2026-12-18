@@ -26,53 +26,6 @@ get_header();
         </a>
     </section>
 
-    <section class="latest-news">
-        <h2>Senaste nyheterna</h2>
-
-        <?php
-        // Retrieve the three latest news posts.
-        $news = new WP_Query(
-            array(
-                'post_type'      => 'post',
-                'posts_per_page' => 3,
-            )
-        );
-
-        if ( $news->have_posts() ) :
-            while ( $news->have_posts() ) :
-                $news->the_post();
-                ?>
-
-                <article>
-                    <h3>
-                        <a href="<?php echo esc_url( get_permalink() ); ?>">
-                            <?php echo esc_html( get_the_title() ); ?>
-                        </a>
-                    </h3>
-
-                    <?php the_excerpt(); ?>
-
-                    <a href="<?php echo esc_url( get_permalink() ); ?>">
-                        Läs mer
-                    </a>
-                </article>
-
-                <?php
-            endwhile;
-
-            // Restore the original post query.
-            wp_reset_postdata();
-
-        else :
-            ?>
-
-            <p>Inga nyheter ännu.</p>
-
-            <?php
-        endif;
-        ?>
-    </section>
-
 </main>
 
 <?php
