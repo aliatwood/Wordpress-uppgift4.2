@@ -565,6 +565,6 @@ article img {
     }
 }
 
-.page-id-70 .entry-title {
-    display: none;
+body.page-id-70 main.page-content > h1:first-child {
+    display: none !important;
 }
