@@ -286,7 +286,7 @@ article img {
    WordPress page ID: 70
    ========================================= */
 
-/* Page container */
+/* Remove standard page width and spacing */
 .page-id-70 .page-content {
     width: 100%;
     max-width: none;
@@ -294,40 +294,58 @@ article img {
     padding: 0;
 }
 
-/* Hero Stack */
+/* -----------------------------------------
+   HERO SECTION
+   ----------------------------------------- */
+
+/* Stack containing Vårt sortiment */
 .page-id-70 .page-hero {
     display: flow-root;
     width: 100%;
     max-width: none;
     margin: 0;
-    padding: 100px 10%;
+    padding: 100px 10% 15px;
     background-color: #e9e4da;
 }
 
-/* Label: Vårt sortiment */
+/* Vårt sortiment label */
 .page-id-70 .page-hero p {
+    margin: 0;
     color: #8b745b;
     font-size: 14px;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
-/* Main product page heading */
-.page-id-70 .page-content h1 {
-    margin: 0 0 20px;
+/* Produkter med omtanke */
+.page-id-70 .page-content > .page-hero + h1 {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 10px 10% 20px;
+    background-color: #e9e4da;
     color: #343c32;
     font-size: clamp(40px, 5vw, 64px);
     font-weight: 500;
     line-height: 1.15;
+    text-align: left;
 }
 
-/* Introductory text */
-.page-id-70 .page-content > p {
-    max-width: 600px;
-    margin-bottom: 30px;
+/* Introductory text under the main heading */
+.page-id-70 .page-content > .page-hero + h1 + p {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 10% 100px;
+    background-color: #e9e4da;
     color: #66645e;
     font-size: 18px;
+    line-height: 1.8;
 }
+
+/* -----------------------------------------
+   PRODUCTS SECTION
+   ----------------------------------------- */
 
 /* Stack containing Upptäck Nordic Living */
 .page-id-70 .products-section {
@@ -351,6 +369,7 @@ article img {
 
 /* Våra favoriter heading */
 .page-id-70 .page-content h2 {
+    width: 100%;
     margin: 0;
     padding: 20px 8% 45px;
     background-color: #f8f7f3;
@@ -360,7 +379,11 @@ article img {
     text-align: center;
 }
 
-/* Product grid: class is on the Columns block */
+/* -----------------------------------------
+   PRODUCT GRID
+   ----------------------------------------- */
+
+/* Columns block with class product-grid */
 .page-id-70 .product-grid {
     display: grid !important;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -384,27 +407,40 @@ article img {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Product card hover effect */
+/* Hover effect */
 .page-id-70 .product-grid > .wp-block-column:hover {
     transform: translateY(-5px);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
 }
 
-/* Product image blocks */
+/* -----------------------------------------
+   PRODUCT IMAGES
+   ----------------------------------------- */
+
+/* Make image block fill the card */
+.page-id-70 .product-grid figure,
 .page-id-70 .product-grid .wp-block-image {
-    width: 100%;
-    margin: 0 0 20px;
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 0 20px !important;
+    padding: 0;
 }
 
-/* Consistent image dimensions */
+/* Force all images to fill the available width */
 .page-id-70 .product-grid .wp-block-image img {
     display: block;
-    width: 100%;
-    height: 320px;
-    max-width: none;
+    width: 100% !important;
+    max-width: none !important;
+    height: 320px !important;
+    margin: 0;
     object-fit: cover;
     object-position: center;
 }
+
+/* -----------------------------------------
+   PRODUCT TEXT
+   ----------------------------------------- */
 
 /* Product names */
 .page-id-70 .product-grid h3 {
@@ -443,7 +479,7 @@ article img {
     }
 
     .page-id-70 .product-grid .wp-block-image img {
-        height: 280px;
+        height: 280px !important;
     }
 }
 
@@ -496,11 +532,16 @@ article img {
 
     /* Products page mobile layout */
     .page-id-70 .page-hero {
-        padding: 70px 7%;
+        padding: 70px 7% 15px;
     }
 
-    .page-id-70 .page-content h1 {
+    .page-id-70 .page-content > .page-hero + h1 {
+        padding: 10px 7% 20px;
         font-size: 40px;
+    }
+
+    .page-id-70 .page-content > .page-hero + h1 + p {
+        padding: 0 7% 70px;
     }
 
     .page-id-70 .products-section {
@@ -519,6 +560,6 @@ article img {
     }
 
     .page-id-70 .product-grid .wp-block-image img {
-        height: 280px;
+        height: 280px !important;
     }
 }
