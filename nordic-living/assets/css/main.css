@@ -85,42 +85,63 @@ main {
    HOMEPAGE
    ========================================= */
 
-.hero {
-    padding: 80px 30px;
-    text-align: center;
-    background-color: #ded9ca;
+.home-page {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
 }
 
-.hero h1 {
-    margin-bottom: 15px;
-    font-size: 42px;
-}
+/* Hero section */
 
 .home-page .hero {
-    padding: 65px 24px 45px;
-    text-align: center;
+    width: 100%;
+    min-height: 550px;
+    padding: 100px 10%;
+    text-align: left;
+    background-color: #f7f5ef;
+}
+
+.home-page .hero .hero-label {
+    margin-bottom: 25px;
+    color: #77736c;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: 400;
 }
 
 .home-page .hero h1 {
-    color: #34382d;
-    font-size: 42px;
-    font-weight: 500;
+    max-width: 850px;
+    margin-bottom: 25px;
+    color: #222;
+    font-size: clamp(52px, 7vw, 88px);
+    font-weight: 400;
+    line-height: 1.05;
 }
 
-.home-page .hero p {
-    color: #55564d;
+.home-page .hero > p:not(.hero-label) {
+    max-width: 620px;
+    margin-bottom: 35px;
+    color: #66645e;
     font-size: 19px;
     line-height: 1.8;
 }
 
-.home-page .hero img {
-    display: block;
-    width: 100%;
-    max-width: 1100px;
-    height: 480px;
-    margin: 40px auto 0;
-    border-radius: 4px;
-    object-fit: cover;
+/* Hero button */
+
+.home-page .hero-button {
+    display: inline-block;
+    padding: 16px 28px;
+    background-color: #343c32;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.home-page .hero-button:hover {
+    background-color: #687052;
 }
 
 /* =========================================
@@ -128,14 +149,45 @@ main {
    ========================================= */
 
 .latest-news {
-    margin-top: 60px;
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 0 25px;
+}
+
+.latest-news h2 {
+    margin-bottom: 35px;
+    color: #34382d;
+    font-size: 32px;
+    font-weight: 500;
 }
 
 .news-item,
 .latest-news article {
     margin: 25px 0;
     padding: 25px;
-    background-color: #fff;
+    background-color: #ffffff;
+}
+
+.latest-news article h3 {
+    margin-bottom: 12px;
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.latest-news article h3 a {
+    color: #343c32;
+    text-decoration: none;
+}
+
+.latest-news article p {
+    margin-bottom: 12px;
+    color: #66645e;
+}
+
+.latest-news article > a {
+    color: #687052;
+    font-weight: 600;
+    text-decoration: none;
 }
 
 article img {
@@ -288,6 +340,7 @@ article img {
    ========================================= */
 
 /* Remove standard page width and spacing */
+
 .page-id-70 .page-content {
     width: 100%;
     max-width: none;
@@ -299,7 +352,6 @@ article img {
    HERO SECTION
    ----------------------------------------- */
 
-/* Stack containing Vårt sortiment */
 .page-id-70 .page-hero {
     display: flow-root;
     width: 100%;
@@ -309,7 +361,6 @@ article img {
     background-color: #e9e4da;
 }
 
-/* Vårt sortiment label */
 .page-id-70 .page-hero p {
     margin: 0;
     color: #8b745b;
@@ -318,7 +369,6 @@ article img {
     text-transform: uppercase;
 }
 
-/* Produkter med omtanke */
 .page-id-70 .page-content > .page-hero + h1 {
     width: 100%;
     max-width: none;
@@ -332,7 +382,6 @@ article img {
     text-align: left;
 }
 
-/* Introductory text under the main heading */
 .page-id-70 .page-content > .page-hero + h1 + p {
     width: 100%;
     max-width: none;
@@ -348,7 +397,6 @@ article img {
    PRODUCTS SECTION
    ----------------------------------------- */
 
-/* Stack containing Upptäck Nordic Living */
 .page-id-70 .products-section {
     display: flow-root;
     width: 100%;
@@ -358,7 +406,6 @@ article img {
     background-color: #f8f7f3;
 }
 
-/* Upptäck Nordic Living label */
 .page-id-70 .products-section p {
     margin: 0;
     color: #8b745b;
@@ -368,7 +415,6 @@ article img {
     text-transform: uppercase;
 }
 
-/* Våra favoriter heading */
 .page-id-70 .page-content h2 {
     width: 100%;
     margin: 0;
@@ -384,7 +430,6 @@ article img {
    PRODUCT GRID
    ----------------------------------------- */
 
-/* Columns block with class product-grid */
 .page-id-70 .product-grid {
     display: grid !important;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -396,7 +441,6 @@ article img {
     background-color: #f8f7f3;
 }
 
-/* Individual product cards */
 .page-id-70 .product-grid > .wp-block-column {
     display: flex;
     flex-direction: column;
@@ -408,7 +452,6 @@ article img {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Hover effect */
 .page-id-70 .product-grid > .wp-block-column:hover {
     transform: translateY(-5px);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
@@ -418,7 +461,6 @@ article img {
    PRODUCT IMAGES
    ----------------------------------------- */
 
-/* Make image block fill the card */
 .page-id-70 .product-grid figure,
 .page-id-70 .product-grid .wp-block-image {
     display: block;
@@ -428,7 +470,6 @@ article img {
     padding: 0;
 }
 
-/* Force all images to fill the available width */
 .page-id-70 .product-grid .wp-block-image img {
     display: block;
     width: 100% !important;
@@ -443,7 +484,6 @@ article img {
    PRODUCT TEXT
    ----------------------------------------- */
 
-/* Product names */
 .page-id-70 .product-grid h3 {
     margin: 0 25px 10px;
     color: #343c32;
@@ -452,7 +492,6 @@ article img {
     line-height: 1.3;
 }
 
-/* Product descriptions and prices */
 .page-id-70 .product-grid p {
     margin: 0 25px 18px;
     color: #77736c;
@@ -460,12 +499,19 @@ article img {
     line-height: 1.7;
 }
 
-/* Product price */
 .page-id-70 .product-grid p:last-child {
     margin-top: auto;
     margin-bottom: 0;
     color: #343c32;
     font-weight: bold;
+}
+
+/* =========================================
+   HIDE PRODUCTS PAGE TITLE
+   ========================================= */
+
+body.page-id-70 main.page-content > h1:first-child {
+    display: none !important;
 }
 
 /* =========================================
@@ -482,6 +528,7 @@ article img {
     .page-id-70 .product-grid .wp-block-image img {
         height: 280px !important;
     }
+
 }
 
 @media (max-width: 700px) {
@@ -496,10 +543,26 @@ article img {
         justify-content: center;
     }
 
-    .hero h1,
-    .about-page h1,
-    .page-id-28 .page-content h1,
+    .home-page .hero {
+        min-height: auto;
+        padding: 75px 7%;
+    }
+
     .home-page .hero h1 {
+        font-size: 48px;
+    }
+
+    .home-page .hero > p:not(.hero-label) {
+        font-size: 17px;
+    }
+
+    .latest-news {
+        margin: 45px auto;
+        padding: 0 20px;
+    }
+
+    .about-page h1,
+    .page-id-28 .page-content h1 {
         font-size: 32px;
     }
 
@@ -515,10 +578,6 @@ article img {
         padding: 45px 20px;
     }
 
-    .home-page .hero img {
-        height: 280px;
-    }
-
     .single-post article h1 {
         font-size: 32px;
     }
@@ -532,6 +591,7 @@ article img {
     }
 
     /* Products page mobile layout */
+
     .page-id-70 .page-hero {
         padding: 70px 7% 15px;
     }
@@ -563,8 +623,5 @@ article img {
     .page-id-70 .product-grid .wp-block-image img {
         height: 280px !important;
     }
-}
 
-body.page-id-70 main.page-content > h1:first-child {
-    display: none !important;
 }
