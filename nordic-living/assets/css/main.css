@@ -5,7 +5,8 @@
  * @package NordicLiving
  */
 
-/* General styles */
+/* ===== General styles ===== */
+
 * {
     margin: 0;
     padding: 0;
@@ -26,7 +27,8 @@ a {
     color: #687052;
 }
 
-/* Header and navigation */
+/* ===== Header and navigation ===== */
+
 .site-header {
     display: flex;
     justify-content: space-between;
@@ -51,9 +53,15 @@ a {
 .main-navigation a {
     color: #333;
     text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-/* Main content */
+.main-navigation a:hover {
+    color: #9a8065;
+}
+
+/* ===== Main content ===== */
+
 main {
     flex: 1;
     max-width: 1100px;
@@ -61,7 +69,8 @@ main {
     padding: 0 25px;
 }
 
-/* Homepage hero section */
+/* ===== Homepage hero ===== */
+
 .hero {
     padding: 80px 30px;
     text-align: center;
@@ -73,7 +82,35 @@ main {
     font-size: 42px;
 }
 
-/* Latest news and article cards */
+.home-page .hero {
+    padding: 65px 24px 45px;
+    text-align: center;
+}
+
+.home-page .hero h1 {
+    color: #34382d;
+    font-size: 42px;
+    font-weight: 500;
+}
+
+.home-page .hero p {
+    color: #55564d;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.home-page .hero img {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    height: 480px;
+    margin: 40px auto 0;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+/* ===== Latest news ===== */
+
 .latest-news {
     margin-top: 60px;
 }
@@ -90,7 +127,8 @@ article img {
     height: auto;
 }
 
-/* Footer */
+/* ===== Footer ===== */
+
 .site-footer {
     margin-top: auto;
     padding: 30px;
@@ -98,7 +136,8 @@ article img {
     background-color: #e9e5da;
 }
 
-/* About page */
+/* ===== About page ===== */
+
 .about-page {
     max-width: 1100px;
     margin: 0 auto;
@@ -121,7 +160,6 @@ article img {
     line-height: 1.8;
 }
 
-/* About page image */
 .about-page figure {
     max-width: 850px;
     margin: 0 auto 40px;
@@ -135,7 +173,8 @@ article img {
     object-fit: cover;
 }
 
-/* AI report page */
+/* ===== AI report page ===== */
+
 .page-id-28 .page-content {
     max-width: 1100px;
     margin: 0 auto;
@@ -175,35 +214,8 @@ article img {
     line-height: 1.8;
 }
 
-/* Homepage image and hero styling */
-.home-page .hero {
-    padding: 65px 24px 45px;
-    text-align: center;
-}
+/* ===== Single news posts ===== */
 
-.home-page .hero h1 {
-    color: #34382d;
-    font-size: 42px;
-    font-weight: 500;
-}
-
-.home-page .hero p {
-    color: #55564d;
-    font-size: 19px;
-    line-height: 1.8;
-}
-
-.home-page .hero img {
-    display: block;
-    width: 100%;
-    max-width: 1100px;
-    height: 480px;
-    margin: 40px auto 0;
-    border-radius: 4px;
-    object-fit: cover;
-}
-
-/* Single news posts */
 .single-post article {
     max-width: 1100px;
     margin: 0 auto;
@@ -246,116 +258,139 @@ article img {
     line-height: 1.8;
 }
 
-/* Products page - based on Moment 4.1 */
-.page-id-70 .page-hero {
-    max-width: 750px;
-    margin: 0 auto 60px;
-    text-align: center;
+/* =========================================
+   PRODUCTS PAGE - WORDPRESS BLOCKS
+   ========================================= */
+
+/* Main page container */
+.page-id-70 .page-content {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
 }
 
-.page-id-70 .eyebrow {
-    margin-bottom: 12px;
-    color: #687052;
-    font-size: 14px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+/* Top hero section */
+.page-id-70 .page-hero {
+    display: flow-root;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 100px 10%;
+    background-color: #e9e4da;
+    text-align: left;
 }
 
 .page-id-70 .page-hero h1 {
     margin-bottom: 20px;
     color: #34382d;
-    font-size: 42px;
+    font-size: clamp(40px, 5vw, 64px);
     font-weight: 500;
+    line-height: 1.1;
 }
 
-.page-id-70 .page-hero > p:last-child {
-    color: #55564d;
+.page-id-70 .page-hero p:last-child {
+    max-width: 600px;
+    color: #66645e;
     font-size: 18px;
     line-height: 1.8;
 }
 
+/* Small eyebrow text */
+.page-id-70 .eyebrow {
+    margin-bottom: 12px;
+    color: #8b745b;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Products section */
 .page-id-70 .products-section {
-    max-width: 1200px;
-    margin: 60px auto 0;
-    padding: 0 10px 60px;
+    display: flow-root;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 90px 8%;
+    background-color: #f8f7f3;
 }
 
-.page-id-70 .section-heading {
-    text-align: center;
+/* Products section heading */
+.page-id-70 .products-section h2 {
+    margin-top: 0;
     margin-bottom: 55px;
-}
-
-.page-id-70 .section-heading h2 {
     color: #34382d;
-    font-size: 30px;
+    font-size: 38px;
     font-weight: 500;
+    text-align: center;
 }
 
-/* Product grid */
-.page-id-70 .product-grid {
+/* Upptäck Nordic Living */
+.page-id-70 .products-section > p:first-child {
+    margin-bottom: 12px;
+    color: #8b745b;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Product columns */
+.page-id-70 .products-section .wp-block-columns {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 30px;
-    align-items: stretch;
+    max-width: 1300px;
+    margin: 0 auto;
 }
 
-/* Product cards */
-.page-id-70 .product-card {
-    display: flex;
-    flex-direction: column;
+/* Individual product cards */
+.page-id-70 .products-section .wp-block-column {
     min-width: 0;
     overflow: hidden;
     background-color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Equal image dimensions */
-.page-id-70 .product-image {
-    width: 100%;
-    height: 280px;
-    overflow: hidden;
+.page-id-70 .products-section .wp-block-column:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
 }
 
-.page-id-70 .product-image img {
+/* Product images */
+.page-id-70 .products-section .wp-block-image {
+    margin: 0;
+}
+
+.page-id-70 .products-section .wp-block-image img {
     display: block;
     width: 100%;
-    height: 100%;
+    height: 320px;
     max-width: none;
     object-fit: cover;
     object-position: center;
 }
 
-/* Product information */
-.page-id-70 .product-info {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    padding: 20px;
-}
-
-.page-id-70 .product-info h3 {
-    margin: 0 0 10px;
+/* Product names */
+.page-id-70 .products-section .wp-block-column h3 {
+    margin: 25px 25px 10px;
     color: #34382d;
     font-size: 22px;
+    font-weight: 500;
 }
 
-.page-id-70 .product-info p {
-    margin-bottom: 15px;
-    color: #55564d;
+/* Product descriptions and prices */
+.page-id-70 .products-section .wp-block-column p {
+    margin: 0 25px 18px;
+    color: #77736c;
     font-size: 16px;
     line-height: 1.7;
 }
 
-.page-id-70 .product-info span {
-    display: block;
-    margin-top: auto;
-    padding-top: 10px;
-    color: #687052;
-    font-weight: bold;
-}
+/* ===== Responsive styles ===== */
 
-/* Responsive styles */
 @media (max-width: 900px) {
-    .page-id-70 .product-grid {
+    .page-id-70 .products-section .wp-block-columns {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
     }
@@ -407,157 +442,29 @@ article img {
         font-size: 17px;
     }
 
-    .page-id-70 .page-hero h1 {
-        font-size: 32px;
-    }
-
-    .page-id-70 .product-grid {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-    .page-id-70 .product-image {
-        height: 260px;
-    }
-}
-
-
-/* Hover effect - Products */
-.page-id-70 .product-card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.page-id-70 .product-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
-}
-
-
-/* ===== Produktsida – WordPress-block ===== */
-
-/* Låt produktsidan använda hela sidans bredd */
-.page-id-70 .page-content {
-    max-width: none;
-    margin: 0;
-    padding: 0;
-}
-
-/* Övre beige sektionen */
-.page-id-70 .page-hero {
-    max-width: none;
-    margin: 0;
-    padding: 100px 10%;
-    background-color: #e9e4da;
-    text-align: left;
-}
-
-.page-id-70 .page-hero h1 {
-    font-size: clamp(40px, 5vw, 64px);
-    font-weight: 500;
-    margin-bottom: 20px;
-}
-
-.page-id-70 .page-hero p:last-child {
-    max-width: 600px;
-    font-size: 18px;
-    color: #66645e;
-}
-
-/* Produktsektionen */
-.page-id-70 .products-section {
-    max-width: none;
-    margin: 0;
-    padding: 90px 8%;
-}
-
-/* Rubrikerna i produktsektionen */
-.page-id-70 .products-section > p:first-child {
-    text-align: center;
-    margin-bottom: 12px;
-}
-
-.page-id-70 .products-section > h2 {
-    text-align: center;
-    font-size: 38px;
-    font-weight: 500;
-    margin-bottom: 55px;
-}
-
-/* Tre produktkolumner */
-.page-id-70 .product-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
-    max-width: 1300px;
-    margin: 0 auto;
-}
-
-/* Varje produktkort */
-.page-id-70 .product-grid > .wp-block-column {
-    background-color: #fff;
-    overflow: hidden;
-    min-width: 0;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.page-id-70 .product-grid > .wp-block-column:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
-}
-
-/* Produktbilder */
-.page-id-70 .product-grid .wp-block-image {
-    margin: 0;
-}
-
-.page-id-70 .product-grid .wp-block-image img {
-    display: block;
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-}
-
-/* Produktnamn, beskrivningar och priser */
-.page-id-70 .product-grid h3,
-.page-id-70 .product-grid p {
-    margin-left: 25px;
-    margin-right: 25px;
-}
-
-.page-id-70 .product-grid h3 {
-    margin-top: 25px;
-    margin-bottom: 10px;
-    font-size: 22px;
-    font-weight: 500;
-    color: #343c32;
-}
-
-.page-id-70 .product-grid p {
-    color: #77736c;
-    margin-bottom: 18px;
-}
-
-/* Responsiv layout */
-@media (max-width: 900px) {
-    .page-id-70 .product-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 600px) {
     .page-id-70 .page-hero {
         padding: 70px 7%;
+    }
+
+    .page-id-70 .page-hero h1 {
+        font-size: 38px;
     }
 
     .page-id-70 .products-section {
         padding: 60px 7%;
     }
 
-    .page-id-70 .product-grid {
-        grid-template-columns: 1fr;
+    .page-id-70 .products-section h2 {
+        font-size: 30px;
+        margin-bottom: 35px;
     }
 
-    .page-id-70 .product-grid .wp-block-image img {
+    .page-id-70 .products-section .wp-block-columns {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .page-id-70 .products-section .wp-block-image img {
         height: 280px;
     }
 }
