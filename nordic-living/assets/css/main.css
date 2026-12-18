@@ -632,3 +632,131 @@ body.page-id-70 main.page-content > h1:first-child {
     }
 
 }
+
+
+/* =========================================
+   TYPOGRAPHY – 10% LARGER TEXT
+   ========================================= */
+
+/* Header */
+.site-logo {
+    font-size: 26.4px;
+}
+
+.main-navigation a {
+    font-size: 17.6px;
+}
+
+/* Homepage */
+.home-page .hero .hero-label {
+    font-size: 14.3px;
+}
+
+.home-page .hero h1 {
+    font-size: clamp(57px, 7.7vw, 97px);
+}
+
+.home-page .hero > p:not(.hero-label) {
+    font-size: 20.9px;
+}
+
+.home-page .hero-button {
+    font-size: 16.5px;
+}
+
+/* News */
+.latest-news h2 {
+    font-size: 35.2px;
+}
+
+.latest-news article h3 {
+    font-size: 23.1px;
+}
+
+.latest-news article p {
+    font-size: 17.6px;
+}
+
+/* About page */
+.about-page h1,
+.page-id-28 .page-content h1,
+.single-post article h1 {
+    font-size: 46.2px;
+}
+
+.about-page p,
+.page-id-28 .page-content p,
+.page-id-28 .page-content ul,
+.single-post .post-content p {
+    font-size: 19.8px;
+}
+
+/* AI report page */
+.page-id-28 .page-content h2 {
+    font-size: 28.6px;
+}
+
+/* Single news */
+.single-post article > p {
+    font-size: 17.6px;
+}
+
+/* Products page */
+.page-id-70 .page-hero p,
+.page-id-70 .products-section p {
+    font-size: 15.4px;
+}
+
+.page-id-70 .page-content > .page-hero + h1 {
+    font-size: clamp(44px, 5.5vw, 70px);
+}
+
+.page-id-70 .page-content > .page-hero + h1 + p {
+    font-size: 19.8px;
+}
+
+.page-id-70 .page-content h2 {
+    font-size: 41.8px;
+}
+
+.page-id-70 .product-grid h3 {
+    font-size: 24.2px;
+}
+
+.page-id-70 .product-grid p {
+    font-size: 17.6px;
+}
+
+/* Footer */
+.site-footer {
+    font-size: 17.6px;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+    .home-page .hero h1 {
+        font-size: 52.8px;
+    }
+
+    .home-page .hero > p:not(.hero-label) {
+        font-size: 18.7px;
+    }
+
+    .about-page h1,
+    .page-id-28 .page-content h1,
+    .single-post article h1 {
+        font-size: 35.2px;
+    }
+
+    .single-post .post-content p {
+        font-size: 18.7px;
+    }
+
+    .page-id-70 .page-content > .page-hero + h1 {
+        font-size: 44px;
+    }
+
+    .page-id-70 .page-content h2 {
+        font-size: 33px;
+    }
+}
