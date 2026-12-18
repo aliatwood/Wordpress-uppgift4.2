@@ -565,7 +565,6 @@ article img {
     }
 }
 
-.page-id-70 .entry-title,
-.page-id-70 .wp-block-post-title {
+.page-id-70 .entry-title {
     display: none;
 }
