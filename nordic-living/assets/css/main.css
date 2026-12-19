@@ -960,3 +960,40 @@ body.page-id-28 main.page-content,
         font-size: 18px;
     }
 }
+
+
+
+/* =====================================
+   AI-REDOVISNING – SLUTLIGA JUSTERINGAR
+===================================== */
+
+/* Samma header och menyhöjd som övriga sidor */
+body.page-id-28 .site-header {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+body.page-id-28 .site-header .container {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* Alla tre texter ska börja på samma vänsterkant */
+body.page-id-28 .ai-report-hero,
+body.page-id-28 .ai-report-hero * {
+    text-align: left !important;
+}
+
+/* Samma innehållsbredd och vänsterkant */
+body.page-id-28 .ai-report-hero > *,
+body.page-id-28 .ai-report-hero .wp-block-group__inner-container > * {
+    width: 100% !important;
+    max-width: 1030px !important;
+    margin-left: 0 !important;
+    margin-right: auto !important;
+}
+
+/* Beige delen börjar direkt efter menyn */
+body.page-id-28 .ai-report-hero {
+    padding-top: 55px !important;
+}
