@@ -1014,3 +1014,137 @@ body.page-id-70 main.page-content > h1:first-child {
         font-size: 30px;
     }
 }
+
+/* =========================================
+   OM OSS – JUSTERINGAR
+   Större text, bredare intro och centrerade rubriker
+   ========================================= */
+
+/* Introduktionens lilla text */
+.about-page > p:first-of-type {
+    width: 100%;
+    padding: 85px 8% 15px;
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-align: left;
+}
+
+/* Huvudrubriken – mer bredd så texten inte bryts för tidigt */
+.about-page > h1:not(:first-child) {
+    width: 100%;
+    max-width: 1250px;
+    padding: 10px 8% 25px;
+    font-size: clamp(48px, 5.5vw, 72px);
+    line-height: 1.15;
+}
+
+/* Introduktionstexten */
+.about-page > p:nth-of-type(2) {
+    width: 100%;
+    max-width: 1100px;
+    padding: 0 8% 85px;
+    font-size: 22px;
+    line-height: 1.9;
+}
+
+/* Historietexten */
+.about-page > .wp-block-columns:first-of-type p {
+    font-size: 20px;
+    line-height: 1.9;
+}
+
+/* Rubriken i historiedelen */
+.about-page > .wp-block-columns:first-of-type h2 {
+    font-size: clamp(34px, 3.8vw, 46px);
+    line-height: 1.25;
+}
+
+/* Etiketterna som ska stå rakt ovanför sina rubriker:
+   "Vår historia", "Det vi tror på" och
+   "Människorna bakom företaget" */
+.about-page > p:has(+ h2) {
+    width: 100%;
+    padding-left: 8%;
+    padding-right: 8%;
+    text-align: center !important;
+    font-size: 17px;
+}
+
+/* Rubrikerna direkt under etiketterna */
+.about-page > p + h2 {
+    width: 100%;
+    padding-left: 8%;
+    padding-right: 8%;
+    text-align: center !important;
+    font-size: 44px;
+    line-height: 1.25;
+}
+
+/* Värderingskortens rubriker */
+.about-page > .wp-block-columns:nth-of-type(2) h3 {
+    font-size: 27px;
+}
+
+/* Värderingskortens brödtext */
+.about-page > .wp-block-columns:nth-of-type(2) p {
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+/* Teamets namn */
+.about-page > .wp-block-columns:nth-of-type(3) h3 {
+    font-size: 26px;
+}
+
+/* Teamets befattningar */
+.about-page > .wp-block-columns:nth-of-type(3) p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+/* Mobilanpassning */
+@media (max-width: 700px) {
+
+    .about-page > p:first-of-type {
+        padding: 60px 7% 15px;
+        font-size: 15px;
+    }
+
+    .about-page > h1:not(:first-child) {
+        padding: 10px 7% 20px;
+        font-size: 40px;
+    }
+
+    .about-page > p:nth-of-type(2) {
+        padding: 0 7% 60px;
+        font-size: 19px;
+    }
+
+    .about-page > .wp-block-columns:first-of-type p {
+        font-size: 18px;
+    }
+
+    .about-page > .wp-block-columns:first-of-type h2 {
+        font-size: 34px;
+    }
+
+    .about-page > p:has(+ h2) {
+        padding: 50px 7% 10px;
+        font-size: 15px;
+    }
+
+    .about-page > p + h2 {
+        padding: 5px 7% 25px;
+        font-size: 32px;
+    }
+
+    .about-page > .wp-block-columns:nth-of-type(2) p,
+    .about-page > .wp-block-columns:nth-of-type(3) p {
+        font-size: 18px;
+    }
+
+    .about-page > .wp-block-columns:nth-of-type(2) h3,
+    .about-page > .wp-block-columns:nth-of-type(3) h3 {
+        font-size: 23px;
+    }
+}
