@@ -49,7 +49,7 @@ img {
 
 .site-logo {
     color: #333;
-    font-size: 26.4px;
+    font-size: 29px;
     font-weight: bold;
     text-decoration: none;
 }
@@ -62,7 +62,7 @@ img {
 
 .main-navigation a {
     color: #333;
-    font-size: 17.6px;
+    font-size: 19px;
     text-decoration: none;
     transition: color 0.3s ease;
 }
