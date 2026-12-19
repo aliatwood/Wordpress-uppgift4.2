@@ -813,3 +813,49 @@ article img {
         height: 280px !important;
     }
 }
+
+/* AI-REDOVISNING */
+.ai-report-page {
+    max-width: 900px;
+    margin: 70px auto;
+    padding: 0 30px;
+}
+
+.ai-report-page h1 {
+    font-size: clamp(42px, 5vw, 58px);
+    color: #343c32;
+    margin-bottom: 25px;
+}
+
+.ai-report-page h2 {
+    font-size: 30px;
+    color: #343c32;
+    margin-top: 55px;
+    margin-bottom: 18px;
+}
+
+.ai-report-page p {
+    font-size: 19px;
+    line-height: 1.8;
+    color: #44483f;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 700px) {
+    .ai-report-page {
+        margin: 40px auto;
+        padding: 0 22px;
+    }
+
+    .ai-report-page h1 {
+        font-size: 38px;
+    }
+
+    .ai-report-page h2 {
+        font-size: 25px;
+    }
+
+    .ai-report-page p {
+        font-size: 17px;
+    }
+}
