@@ -814,12 +814,12 @@ article img {
     }
 }
 
+
 /* =====================================
    AI-REDOVISNING
 ===================================== */
 
-/* Dölj WordPress automatiska sidrubrik,
-   men behåll H1-rubriken i sidinnehållet */
+/* Dölj WordPress automatiska sidrubrik */
 body.page-id-28 main.page-content > h1:first-child {
     display: none !important;
 }
@@ -833,20 +833,23 @@ body.page-id-28 main.page-content > h1:first-child {
     color: #44483f;
 }
 
-/* Endast introduktionen får ljus bakgrund */
+/* Ljus bakgrund – endast de tre första blocken */
 .ai-report-hero {
     box-sizing: border-box;
     width: 100vw;
     margin-left: calc(50% - 50vw);
     padding: 90px 30px 80px;
     background: #f2efe8;
+    text-align: left;
 }
 
-/* Begränsa bredden på innehållet i introduktionen */
+/* Begränsa introduktionens innehåll */
 .ai-report-hero > * {
     max-width: 1030px;
+    width: 100%;
     margin-left: auto;
     margin-right: auto;
+    text-align: left;
 }
 
 /* Dokumentation */
@@ -860,7 +863,7 @@ body.page-id-28 main.page-content > h1:first-child {
 
 /* Huvudrubrik */
 .ai-report-hero h1 {
-    font-size: clamp(48px, 6vw, 76px);
+    font-size: clamp(58px, 6vw, 76px);
     font-weight: 400;
     line-height: 1.1;
     color: #242820;
@@ -874,6 +877,7 @@ body.page-id-28 main.page-content > h1:first-child {
     line-height: 1.7;
     color: #66675f;
     margin-bottom: 0;
+    max-width: 1030px;
 }
 
 /* Innehållet under introduktionen */
