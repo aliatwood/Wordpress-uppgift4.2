@@ -1148,3 +1148,11 @@ body.page-id-70 main.page-content > h1:first-child {
         font-size: 23px;
     }
 }
+
+/* OM OSS – CENTRERADE OCH STÖRRE SEKTIONSRUBRIKER */
+.about-page p:has(+ h2) {
+    text-align: center;
+    font-size: 17px;
+    margin-left: auto;
+    margin-right: auto;
+}
