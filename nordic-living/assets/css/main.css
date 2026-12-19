@@ -815,10 +815,6 @@ article img {
 }
 
 
-
-
-
-
 /* =====================================
    AI-REDOVISNING
 ===================================== */
@@ -860,7 +856,7 @@ body.page-id-28 main.page-content,
     display: block;
     width: 100%;
     max-width: 1030px;
-    margin-left: auto !important;
+    margin-left: 0 !important;
     margin-right: auto !important;
     text-align: left !important;
 }
@@ -886,7 +882,7 @@ body.page-id-28 main.page-content,
     font-weight: 400;
     line-height: 1.1;
     color: #242820;
-    margin: 0 auto 40px !important;
+    margin: 0 0 40px 0 !important;
     text-align: left !important;
 }
 
@@ -959,41 +955,4 @@ body.page-id-28 main.page-content,
     .ai-report-page li {
         font-size: 18px;
     }
-}
-
-
-
-/* =====================================
-   AI-REDOVISNING – SLUTLIGA JUSTERINGAR
-===================================== */
-
-/* Samma header och menyhöjd som övriga sidor */
-body.page-id-28 .site-header {
-    padding-top: 0 !important;
-    padding-bottom: 0 !important;
-}
-
-body.page-id-28 .site-header .container {
-    padding-top: 0 !important;
-    padding-bottom: 0 !important;
-}
-
-/* Alla tre texter ska börja på samma vänsterkant */
-body.page-id-28 .ai-report-hero,
-body.page-id-28 .ai-report-hero * {
-    text-align: left !important;
-}
-
-/* Samma innehållsbredd och vänsterkant */
-body.page-id-28 .ai-report-hero > *,
-body.page-id-28 .ai-report-hero .wp-block-group__inner-container > * {
-    width: 100% !important;
-    max-width: 1030px !important;
-    margin-left: 0 !important;
-    margin-right: auto !important;
-}
-
-/* Beige delen börjar direkt efter menyn */
-body.page-id-28 .ai-report-hero {
-    padding-top: 55px !important;
 }
