@@ -844,7 +844,7 @@ body.page-id-28 .ai-report-page {
     box-sizing: border-box;
     width: 100vw;
     margin-left: calc(50% - 50vw);
-    padding: 55px 12% 110px;
+    padding: 70px 25% 110px;
     background-color: #e9e4da !important;
     text-align: left !important;
 }
@@ -872,7 +872,7 @@ body.page-id-28 .ai-report-page {
     text-align: left !important;
 }
 
-/* AI-redovisning – endast denna text görs större */
+/* AI-redovisning */
 .ai-report-hero h1 {
     display: block;
     box-sizing: border-box;
@@ -930,7 +930,7 @@ body.page-id-28 .ai-report-page {
     .ai-report-hero {
         width: 100vw;
         margin-left: calc(50% - 50vw);
-        padding: 45px 22px 70px;
+        padding: 60px 30px 70px;
     }
 
     .ai-report-hero h1 {
