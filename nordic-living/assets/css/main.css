@@ -49,7 +49,7 @@ img {
 
 .site-logo {
     color: #333;
-    font-size: 24px;
+    font-size: 26.4px;
     font-weight: bold;
     text-decoration: none;
 }
@@ -62,6 +62,7 @@ img {
 
 .main-navigation a {
     color: #333;
+    font-size: 17.6px;
     text-decoration: none;
     transition: color 0.3s ease;
 }
@@ -92,8 +93,6 @@ main {
     padding: 0;
 }
 
-/* Hero section */
-
 .home-page .hero {
     width: 100%;
     min-height: 550px;
@@ -105,7 +104,7 @@ main {
 .home-page .hero .hero-label {
     margin-bottom: 25px;
     color: #77736c;
-    font-size: 13px;
+    font-size: 14.3px;
     letter-spacing: 4px;
     font-weight: 400;
 }
@@ -114,7 +113,7 @@ main {
     max-width: 850px;
     margin-bottom: 25px;
     color: #222;
-    font-size: clamp(52px, 7vw, 88px);
+    font-size: clamp(57px, 7.7vw, 97px);
     font-weight: 400;
     line-height: 1.05;
 }
@@ -123,18 +122,16 @@ main {
     max-width: 620px;
     margin-bottom: 35px;
     color: #66645e;
-    font-size: 19px;
+    font-size: 20.9px;
     line-height: 1.8;
 }
-
-/* Hero button */
 
 .home-page .hero-button {
     display: inline-block;
     padding: 16px 28px;
     background-color: #343c32;
     color: #ffffff;
-    font-size: 15px;
+    font-size: 16.5px;
     font-weight: 600;
     text-decoration: none;
     transition: background-color 0.3s ease;
@@ -157,7 +154,7 @@ main {
 .latest-news h2 {
     margin-bottom: 35px;
     color: #34382d;
-    font-size: 32px;
+    font-size: 35.2px;
     font-weight: 500;
 }
 
@@ -170,7 +167,7 @@ main {
 
 .latest-news article h3 {
     margin-bottom: 12px;
-    font-size: 21px;
+    font-size: 23.1px;
     font-weight: 500;
 }
 
@@ -182,6 +179,7 @@ main {
 .latest-news article p {
     margin-bottom: 12px;
     color: #66645e;
+    font-size: 17.6px;
 }
 
 .latest-news article > a {
@@ -200,622 +198,54 @@ article img {
    ========================================= */
 
 .about-page {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 70px 24px;
-}
-
-.about-page h1 {
-    margin-bottom: 40px;
-    color: #34382d;
-    font-size: 42px;
-    font-weight: 500;
-    text-align: center;
-}
-
-.about-page p {
-    max-width: 750px;
-    margin: 0 auto 24px;
-    color: #55564d;
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-.about-page figure {
-    max-width: 850px;
-    margin: 0 auto 40px;
-}
-
-.about-page figure img {
-    display: block;
-    width: 100%;
-    height: 450px;
-    border-radius: 4px;
-    object-fit: cover;
-}
-
-/* =========================================
-   AI REPORT PAGE
-   ========================================= */
-
-.page-id-28 .page-content {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 70px 24px;
-}
-
-.page-id-28 .page-content h1 {
-    margin-bottom: 40px;
-    color: #34382d;
-    font-size: 42px;
-    font-weight: 500;
-    text-align: center;
-}
-
-.page-id-28 .page-content h2 {
-    max-width: 750px;
-    margin: 55px auto 25px;
-    color: #34382d;
-    font-size: 26px;
-    font-weight: 500;
-}
-
-.page-id-28 .page-content p {
-    max-width: 750px;
-    margin: 0 auto 24px;
-    color: #55564d;
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-.page-id-28 .page-content ul {
-    max-width: 750px;
-    margin: 0 auto 30px;
-    padding-left: 25px;
-    color: #55564d;
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-/* =========================================
-   SINGLE NEWS POSTS
-   ========================================= */
-
-.single-post article {
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
-.single-post article h1 {
-    margin-bottom: 25px;
-    color: #34382d;
-    font-size: 42px;
-    font-weight: 500;
-    text-align: center;
-}
-
-.single-post article > p {
-    margin: 0 auto 35px;
-    color: #77776d;
-    font-size: 16px;
-    text-align: center;
-}
-
-.single-post article > img {
-    display: block;
-    width: 100%;
-    max-width: 850px;
-    height: 450px;
-    margin: 0 auto 45px;
-    border-radius: 4px;
-    object-fit: cover;
-}
-
-.single-post .post-content {
-    max-width: 750px;
-    margin: 0 auto;
-}
-
-.single-post .post-content p {
-    margin-bottom: 24px;
-    color: #55564d;
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-/* =========================================
-   FOOTER
-   ========================================= */
-
-.site-footer {
-    margin-top: auto;
-    padding: 30px;
-    text-align: center;
-    background-color: #343c32;
-    color: #ffffff;
-}
-
-.site-footer p,
-.site-footer a,
-.site-footer h3 {
-    color: #ffffff;
-}
-
-/* =========================================
-   PRODUCTS PAGE
-   WordPress page ID: 70
-   ========================================= */
-
-/* Remove standard page width and spacing */
-
-.page-id-70 .page-content {
     width: 100%;
     max-width: none;
     margin: 0;
     padding: 0;
 }
 
-/* -----------------------------------------
-   HERO SECTION
-   ----------------------------------------- */
-
-.page-id-70 .page-hero {
-    display: flow-root;
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 100px 10% 15px;
-    background-color: #e9e4da;
-}
-
-.page-id-70 .page-hero p {
-    margin: 0;
-    color: #8b745b;
-    font-size: 14px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.page-id-70 .page-content > .page-hero + h1 {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 10px 10% 20px;
-    background-color: #e9e4da;
-    color: #343c32;
-    font-size: clamp(40px, 5vw, 64px);
-    font-weight: 500;
-    line-height: 1.15;
-    text-align: left;
-}
-
-.page-id-70 .page-content > .page-hero + h1 + p {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 0 10% 100px;
-    background-color: #e9e4da;
-    color: #66645e;
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-/* -----------------------------------------
-   PRODUCTS SECTION
-   ----------------------------------------- */
-
-.page-id-70 .products-section {
-    display: flow-root;
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 35px 8% 0;
-    background-color: #f8f7f3;
-}
-
-.page-id-70 .products-section p {
-    margin: 0;
-    color: #8b745b;
-    font-size: 14px;
-    letter-spacing: 2px;
-    text-align: center;
-    text-transform: uppercase;
-}
-
-.page-id-70 .page-content h2 {
-    width: 100%;
-    margin: 0;
-    padding: 20px 8% 45px;
-    background-color: #f8f7f3;
-    color: #343c32;
-    font-size: 38px;
-    font-weight: 500;
-    text-align: center;
-}
-
-/* -----------------------------------------
-   PRODUCT GRID
-   ----------------------------------------- */
-
-.page-id-70 .product-grid {
-    display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 0 8% 90px;
-    background-color: #f8f7f3;
-}
-
-.page-id-70 .product-grid > .wp-block-column {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    margin: 0 !important;
-    padding: 0 0 25px;
-    overflow: hidden;
-    background-color: #fff;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.page-id-70 .product-grid > .wp-block-column:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
-}
-
-/* -----------------------------------------
-   PRODUCT IMAGES
-   ----------------------------------------- */
-
-.page-id-70 .product-grid figure,
-.page-id-70 .product-grid .wp-block-image {
-    display: block;
-    width: 100% !important;
-    max-width: none !important;
-    margin: 0 0 20px !important;
-    padding: 0;
-}
-
-.page-id-70 .product-grid .wp-block-image img {
-    display: block;
-    width: 100% !important;
-    max-width: none !important;
-    height: 320px !important;
-    margin: 0;
-    object-fit: cover;
-    object-position: center;
-}
-
-/* -----------------------------------------
-   PRODUCT TEXT
-   ----------------------------------------- */
-
-.page-id-70 .product-grid h3 {
-    margin: 0 25px 10px;
-    color: #343c32;
-    font-size: 22px;
-    font-weight: 500;
-    line-height: 1.3;
-}
-
-.page-id-70 .product-grid p {
-    margin: 0 25px 18px;
-    color: #77736c;
-    font-size: 16px;
-    line-height: 1.7;
-}
-
-.page-id-70 .product-grid p:last-child {
-    margin-top: auto;
-    margin-bottom: 0;
-    color: #343c32;
-    font-weight: bold;
-}
-
-/* =========================================
-   HIDE PRODUCTS PAGE TITLE
-   ========================================= */
-
-body.page-id-70 main.page-content > h1:first-child {
-    display: none !important;
-}
-
-/* =========================================
-   RESPONSIVE DESIGN
-   ========================================= */
-
-@media (max-width: 900px) {
-
-    .page-id-70 .product-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
-    }
-
-    .page-id-70 .product-grid .wp-block-image img {
-        height: 280px !important;
-    }
-
-}
-
-@media (max-width: 700px) {
-
-    .site-header {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .main-navigation ul {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .home-page .hero {
-        min-height: auto;
-        padding: 100px 7% 75px;
-    }
-
-    .home-page .hero h1 {
-        font-size: 48px;
-    }
-
-    .home-page .hero > p:not(.hero-label) {
-        font-size: 17px;
-    }
-
-    .latest-news {
-        margin: 45px auto;
-        padding: 0 20px;
-    }
-
-    .about-page h1,
-    .page-id-28 .page-content h1 {
-        font-size: 32px;
-    }
-
-    .about-page {
-        padding: 45px 20px;
-    }
-
-    .about-page figure img {
-        height: 280px;
-    }
-
-    .page-id-28 .page-content {
-        padding: 45px 20px;
-    }
-
-    .single-post article h1 {
-        font-size: 32px;
-    }
-
-    .single-post article > img {
-        height: 280px;
-    }
-
-    .single-post .post-content p {
-        font-size: 17px;
-    }
-
-    /* Products page mobile layout */
-
-    .page-id-70 .page-hero {
-        padding: 70px 7% 15px;
-    }
-
-    .page-id-70 .page-content > .page-hero + h1 {
-        padding: 10px 7% 20px;
-        font-size: 40px;
-    }
-
-    .page-id-70 .page-content > .page-hero + h1 + p {
-        padding: 0 7% 70px;
-    }
-
-    .page-id-70 .products-section {
-        padding: 30px 7% 0;
-    }
-
-    .page-id-70 .page-content h2 {
-        padding: 15px 7% 35px;
-        font-size: 30px;
-    }
-
-    .page-id-70 .product-grid {
-        grid-template-columns: 1fr;
-        padding: 0 7% 60px;
-        gap: 25px;
-    }
-
-    .page-id-70 .product-grid .wp-block-image img {
-        height: 280px !important;
-    }
-
-}
-
-
-/* =========================================
-   TYPOGRAPHY – 10% LARGER TEXT
-   ========================================= */
-
-/* Header */
-.site-logo {
-    font-size: 26.4px;
-}
-
-.main-navigation a {
-    font-size: 17.6px;
-}
-
-/* Homepage */
-.home-page .hero .hero-label {
-    font-size: 14.3px;
-}
-
-.home-page .hero h1 {
-    font-size: clamp(57px, 7.7vw, 97px);
-}
-
-.home-page .hero > p:not(.hero-label) {
-    font-size: 20.9px;
-}
-
-.home-page .hero-button {
-    font-size: 16.5px;
-}
-
-/* News */
-.latest-news h2 {
-    font-size: 35.2px;
-}
-
-.latest-news article h3 {
-    font-size: 23.1px;
-}
-
-.latest-news article p {
-    font-size: 17.6px;
-}
-
-/* About page */
-.about-page h1,
-.page-id-28 .page-content h1,
-.single-post article h1 {
-    font-size: 46.2px;
-}
-
-.about-page p,
-.page-id-28 .page-content p,
-.page-id-28 .page-content ul,
-.single-post .post-content p {
-    font-size: 19.8px;
-}
-
-/* AI report page */
-.page-id-28 .page-content h2 {
-    font-size: 28.6px;
-}
-
-/* Single news */
-.single-post article > p {
-    font-size: 17.6px;
-}
-
-/* Products page */
-.page-id-70 .page-hero p,
-.page-id-70 .products-section p {
-    font-size: 15.4px;
-}
-
-.page-id-70 .page-content > .page-hero + h1 {
-    font-size: clamp(44px, 5.5vw, 70px);
-}
-
-.page-id-70 .page-content > .page-hero + h1 + p {
-    font-size: 19.8px;
-}
-
-.page-id-70 .page-content h2 {
-    font-size: 41.8px;
-}
-
-.page-id-70 .product-grid h3 {
-    font-size: 24.2px;
-}
-
-.page-id-70 .product-grid p {
-    font-size: 17.6px;
-}
-
-/* Footer */
-.site-footer {
-    font-size: 17.6px;
-}
-
-/* Mobile */
-@media (max-width: 700px) {
-    .home-page .hero h1 {
-        font-size: 52.8px;
-    }
-
-    .home-page .hero > p:not(.hero-label) {
-        font-size: 18.7px;
-    }
-
-    .about-page h1,
-    .page-id-28 .page-content h1,
-    .single-post article h1 {
-        font-size: 35.2px;
-    }
-
-    .single-post .post-content p {
-        font-size: 18.7px;
-    }
-
-    .page-id-70 .page-content > .page-hero + h1 {
-        font-size: 44px;
-    }
-
-    .page-id-70 .page-content h2 {
-        font-size: 33px;
-    }
-}
-
-
-/* =========================================
-   OM OSS – DESIGN SOM I UPPGIFT 4.1
-   ========================================= */
-
-/* Sidans grundlayout */
-.about-page {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 0;
-}
-
-/* Dölj WordPress sidtitel "Om oss" */
+/* Dölj WordPress sidtitel */
 .about-page > h1:first-child {
     display: none !important;
 }
 
-/* -----------------------------------------
-   INTRODUKTION
-   ----------------------------------------- */
-
+/* Introduktionens lilla text */
 .about-page > p:first-of-type {
+    width: 100%;
     margin: 0;
-    padding: 85px 10% 15px;
+    padding: 85px 8% 15px;
     color: #8b745b;
-    font-size: 14px;
+    font-size: 17px;
     letter-spacing: 3px;
+    text-align: left;
     text-transform: uppercase;
 }
 
+/* Huvudrubrik */
 .about-page > h1:not(:first-child) {
-    max-width: 1000px;
+    width: 100%;
+    max-width: 1250px;
     margin: 0;
-    padding: 10px 10% 20px;
+    padding: 10px 8% 25px;
     color: #343c32;
-    font-size: clamp(42px, 5vw, 64px);
+    font-size: clamp(48px, 5.5vw, 72px);
     font-weight: 400;
     line-height: 1.15;
     text-align: left;
 }
 
+/* Introduktionstext */
 .about-page > p:nth-of-type(2) {
-    max-width: 800px;
+    width: 100%;
+    max-width: 1100px;
     margin: 0;
-    padding: 0 10% 85px;
+    padding: 0 8% 85px;
     color: #66645e;
-    font-size: 19px;
-    line-height: 1.8;
+    font-size: 22px;
+    line-height: 1.9;
 }
 
-/* -----------------------------------------
-   HISTORIA – TEXT VÄNSTER, BILD HÖGER
-   ----------------------------------------- */
-
+/* Historiedelen */
 .about-page > .wp-block-columns:first-of-type {
     display: flex;
     align-items: center;
@@ -836,16 +266,16 @@ body.page-id-70 main.page-content > h1:first-child {
     max-width: none;
     margin: 0 0 22px;
     color: #66645e;
-    font-size: 17px;
-    line-height: 1.8;
+    font-size: 20px;
+    line-height: 1.9;
 }
 
 .about-page > .wp-block-columns:first-of-type h2 {
     margin: 10px 0 25px;
     color: #343c32;
-    font-size: clamp(30px, 3.5vw, 43px);
+    font-size: clamp(34px, 3.8vw, 46px);
     font-weight: 400;
-    line-height: 1.2;
+    line-height: 1.25;
 }
 
 .about-page > .wp-block-columns:first-of-type figure {
@@ -861,33 +291,32 @@ body.page-id-70 main.page-content > h1:first-child {
     object-fit: cover;
 }
 
-/* -----------------------------------------
-   VÄRDERINGAR OCH TEAM – SEKTIONSRUBRIKER
-   ----------------------------------------- */
-
-.about-page > p:not(:first-of-type, :nth-of-type(2)) {
-    margin: 0;
+/* Etiketter ovanför sektionsrubriker */
+.about-page p:has(+ h2) {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
     padding: 65px 8% 10px;
     color: #8b745b;
-    font-size: 14px;
+    font-size: 19px;
     letter-spacing: 3px;
-    text-align: center;
+    text-align: center !important;
     text-transform: uppercase;
 }
 
-.about-page > h2 {
+/* Sektionsrubriker direkt efter etiketterna */
+.about-page p:has(+ h2) + h2 {
+    width: 100%;
     margin: 0;
     padding: 5px 8% 35px;
     color: #343c32;
-    font-size: 38px;
+    font-size: 44px;
     font-weight: 400;
-    text-align: center;
+    line-height: 1.25;
+    text-align: center !important;
 }
 
-/* -----------------------------------------
-   VÄRDERINGSKORT
-   ----------------------------------------- */
-
+/* Värderingskort */
 .about-page > .wp-block-columns:nth-of-type(2) {
     display: flex;
     gap: 25px;
@@ -908,7 +337,7 @@ body.page-id-70 main.page-content > h1:first-child {
 .about-page > .wp-block-columns:nth-of-type(2) h3 {
     margin: 0 0 15px;
     color: #343c32;
-    font-size: 23px;
+    font-size: 27px;
     font-weight: 500;
 }
 
@@ -916,14 +345,11 @@ body.page-id-70 main.page-content > h1:first-child {
     max-width: none;
     margin: 0;
     color: #66645e;
-    font-size: 16px;
-    line-height: 1.8;
+    font-size: 19px;
+    line-height: 1.9;
 }
 
-/* -----------------------------------------
-   TEAM
-   ----------------------------------------- */
-
+/* Team */
 .about-page > .wp-block-columns:nth-of-type(3) {
     display: flex;
     gap: 30px;
@@ -956,7 +382,7 @@ body.page-id-70 main.page-content > h1:first-child {
 .about-page > .wp-block-columns:nth-of-type(3) h3 {
     margin: 0 0 5px;
     color: #343c32;
-    font-size: 22px;
+    font-size: 26px;
     font-weight: 500;
 }
 
@@ -964,146 +390,318 @@ body.page-id-70 main.page-content > h1:first-child {
     max-width: none;
     margin: 0;
     color: #77736c;
-    font-size: 16px;
-}
-
-/* -----------------------------------------
-   MOBILANPASSNING
-   ----------------------------------------- */
-
-@media (max-width: 700px) {
-
-    .about-page > p:first-of-type {
-        padding: 60px 7% 15px;
-    }
-
-    .about-page > h1:not(:first-child) {
-        padding: 10px 7% 20px;
-        font-size: 38px;
-    }
-
-    .about-page > p:nth-of-type(2) {
-        padding: 0 7% 60px;
-        font-size: 17px;
-    }
-
-    .about-page > .wp-block-columns {
-        flex-direction: column;
-        gap: 25px;
-        padding: 50px 7%;
-    }
-
-    .about-page > .wp-block-columns:first-of-type img {
-        height: 280px;
-    }
-
-    .about-page > .wp-block-columns:nth-of-type(2) > .wp-block-column {
-        padding: 25px;
-    }
-
-    .about-page > .wp-block-columns:nth-of-type(3) img {
-        height: 320px;
-    }
-
-    .about-page > p:not(:first-of-type, :nth-of-type(2)) {
-        padding: 50px 7% 10px;
-    }
-
-    .about-page > h2 {
-        padding: 5px 7% 25px;
-        font-size: 30px;
-    }
-}
-
-/* =========================================
-   OM OSS – JUSTERINGAR
-   Större text, bredare intro och centrerade rubriker
-   ========================================= */
-
-/* Introduktionens lilla text */
-.about-page > p:first-of-type {
-    width: 100%;
-    padding: 85px 8% 15px;
-    font-size: 17px;
-    letter-spacing: 3px;
-    text-align: left;
-}
-
-/* Huvudrubriken – mer bredd så texten inte bryts för tidigt */
-.about-page > h1:not(:first-child) {
-    width: 100%;
-    max-width: 1250px;
-    padding: 10px 8% 25px;
-    font-size: clamp(48px, 5.5vw, 72px);
-    line-height: 1.15;
-}
-
-/* Introduktionstexten */
-.about-page > p:nth-of-type(2) {
-    width: 100%;
-    max-width: 1100px;
-    padding: 0 8% 85px;
-    font-size: 22px;
-    line-height: 1.9;
-}
-
-/* Historietexten */
-.about-page > .wp-block-columns:first-of-type p {
-    font-size: 20px;
-    line-height: 1.9;
-}
-
-/* Rubriken i historiedelen */
-.about-page > .wp-block-columns:first-of-type h2 {
-    font-size: clamp(34px, 3.8vw, 46px);
-    line-height: 1.25;
-}
-
-/* Etiketterna som ska stå rakt ovanför sina rubriker:
-   "Vår historia", "Det vi tror på" och
-   "Människorna bakom företaget" */
-.about-page > p:has(+ h2) {
-    width: 100%;
-    padding-left: 8%;
-    padding-right: 8%;
-    text-align: center !important;
-    font-size: 17px;
-}
-
-/* Rubrikerna direkt under etiketterna */
-.about-page > p + h2 {
-    width: 100%;
-    padding-left: 8%;
-    padding-right: 8%;
-    text-align: center !important;
-    font-size: 44px;
-    line-height: 1.25;
-}
-
-/* Värderingskortens rubriker */
-.about-page > .wp-block-columns:nth-of-type(2) h3 {
-    font-size: 27px;
-}
-
-/* Värderingskortens brödtext */
-.about-page > .wp-block-columns:nth-of-type(2) p {
-    font-size: 19px;
-    line-height: 1.9;
-}
-
-/* Teamets namn */
-.about-page > .wp-block-columns:nth-of-type(3) h3 {
-    font-size: 26px;
-}
-
-/* Teamets befattningar */
-.about-page > .wp-block-columns:nth-of-type(3) p {
     font-size: 19px;
     line-height: 1.7;
 }
 
-/* Mobilanpassning */
+/* =========================================
+   AI REPORT PAGE
+   ========================================= */
+
+.page-id-28 .page-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 24px;
+}
+
+.page-id-28 .page-content h1 {
+    margin-bottom: 40px;
+    color: #34382d;
+    font-size: 46.2px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.page-id-28 .page-content h2 {
+    max-width: 750px;
+    margin: 55px auto 25px;
+    color: #34382d;
+    font-size: 28.6px;
+    font-weight: 500;
+}
+
+.page-id-28 .page-content p,
+.page-id-28 .page-content ul {
+    max-width: 750px;
+    margin: 0 auto 24px;
+    color: #55564d;
+    font-size: 19.8px;
+    line-height: 1.8;
+}
+
+.page-id-28 .page-content ul {
+    margin-bottom: 30px;
+    padding-left: 25px;
+}
+
+/* =========================================
+   SINGLE NEWS POSTS
+   ========================================= */
+
+.single-post article {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.single-post article h1 {
+    margin-bottom: 25px;
+    color: #34382d;
+    font-size: 46.2px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.single-post article > p {
+    margin: 0 auto 35px;
+    color: #77776d;
+    font-size: 17.6px;
+    text-align: center;
+}
+
+.single-post article > img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: 450px;
+    margin: 0 auto 45px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.single-post .post-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.single-post .post-content p {
+    margin-bottom: 24px;
+    color: #55564d;
+    font-size: 19.8px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   PRODUCTS PAGE
+   WordPress page ID: 70
+   ========================================= */
+
+.page-id-70 .page-content {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.page-id-70 .page-hero {
+    display: flow-root;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 100px 10% 15px;
+    background-color: #e9e4da;
+}
+
+.page-id-70 .page-hero p {
+    margin: 0;
+    color: #8b745b;
+    font-size: 15.4px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.page-id-70 .page-content > h1:first-child {
+    display: none !important;
+}
+
+.page-id-70 .page-content > .page-hero + h1 {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 10px 10% 20px;
+    background-color: #e9e4da;
+    color: #343c32;
+    font-size: clamp(44px, 5.5vw, 70px);
+    font-weight: 500;
+    line-height: 1.15;
+    text-align: left;
+}
+
+.page-id-70 .page-content > .page-hero + h1 + p {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 10% 100px;
+    background-color: #e9e4da;
+    color: #66645e;
+    font-size: 19.8px;
+    line-height: 1.8;
+}
+
+.page-id-70 .products-section {
+    display: flow-root;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 35px 8% 0;
+    background-color: #f8f7f3;
+}
+
+.page-id-70 .products-section p {
+    margin: 0;
+    color: #8b745b;
+    font-size: 15.4px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.page-id-70 .page-content h2 {
+    width: 100%;
+    margin: 0;
+    padding: 20px 8% 45px;
+    background-color: #f8f7f3;
+    color: #343c32;
+    font-size: 41.8px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.page-id-70 .product-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 8% 90px;
+    background-color: #f8f7f3;
+}
+
+.page-id-70 .product-grid > .wp-block-column {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    margin: 0 !important;
+    padding: 0 0 25px;
+    overflow: hidden;
+    background-color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.page-id-70 .product-grid > .wp-block-column:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.page-id-70 .product-grid figure,
+.page-id-70 .product-grid .wp-block-image {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 0 20px !important;
+    padding: 0;
+}
+
+.page-id-70 .product-grid .wp-block-image img {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    height: 320px !important;
+    margin: 0;
+    object-fit: cover;
+    object-position: center;
+}
+
+.page-id-70 .product-grid h3 {
+    margin: 0 25px 10px;
+    color: #343c32;
+    font-size: 24.2px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.page-id-70 .product-grid p {
+    margin: 0 25px 18px;
+    color: #77736c;
+    font-size: 17.6px;
+    line-height: 1.7;
+}
+
+.page-id-70 .product-grid p:last-child {
+    margin-top: auto;
+    margin-bottom: 0;
+    color: #343c32;
+    font-weight: bold;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.site-footer {
+    margin-top: auto;
+    padding: 30px;
+    text-align: center;
+    background-color: #343c32;
+    color: #ffffff;
+    font-size: 17.6px;
+}
+
+.site-footer p,
+.site-footer a,
+.site-footer h3 {
+    color: #ffffff;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .page-id-70 .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .page-id-70 .product-grid .wp-block-image img {
+        height: 280px !important;
+    }
+}
+
 @media (max-width: 700px) {
+
+    .site-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-navigation ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home-page .hero {
+        min-height: auto;
+        padding: 100px 7% 75px;
+    }
+
+    .home-page .hero h1 {
+        font-size: 52.8px;
+    }
+
+    .home-page .hero > p:not(.hero-label) {
+        font-size: 18.7px;
+    }
+
+    .latest-news {
+        margin: 45px auto;
+        padding: 0 20px;
+    }
+
+    .about-page {
+        padding: 0;
+    }
 
     .about-page > p:first-of-type {
         padding: 60px 7% 15px;
@@ -1120,6 +718,12 @@ body.page-id-70 main.page-content > h1:first-child {
         font-size: 19px;
     }
 
+    .about-page > .wp-block-columns {
+        flex-direction: column;
+        gap: 25px;
+        padding: 50px 7%;
+    }
+
     .about-page > .wp-block-columns:first-of-type p {
         font-size: 18px;
     }
@@ -1128,14 +732,22 @@ body.page-id-70 main.page-content > h1:first-child {
         font-size: 34px;
     }
 
-    .about-page > p:has(+ h2) {
+    .about-page > .wp-block-columns:first-of-type img {
+        height: 280px;
+    }
+
+    .about-page p:has(+ h2) {
         padding: 50px 7% 10px;
         font-size: 15px;
     }
 
-    .about-page > p + h2 {
+    .about-page p:has(+ h2) + h2 {
         padding: 5px 7% 25px;
         font-size: 32px;
+    }
+
+    .about-page > .wp-block-columns:nth-of-type(2) > .wp-block-column {
+        padding: 25px;
     }
 
     .about-page > .wp-block-columns:nth-of-type(2) p,
@@ -1147,12 +759,57 @@ body.page-id-70 main.page-content > h1:first-child {
     .about-page > .wp-block-columns:nth-of-type(3) h3 {
         font-size: 23px;
     }
-}
 
-/* OM OSS – CENTRERADE OCH STÖRRE SEKTIONSRUBRIKER */
-.about-page p:has(+ h2) {
-    text-align: center;
-    font-size: 17px;
-    margin-left: auto;
-    margin-right: auto;
+    .about-page > .wp-block-columns:nth-of-type(3) img {
+        height: 320px;
+    }
+
+    .page-id-28 .page-content {
+        padding: 45px 20px;
+    }
+
+    .page-id-28 .page-content h1,
+    .single-post article h1 {
+        font-size: 35.2px;
+    }
+
+    .single-post article > img {
+        height: 280px;
+    }
+
+    .single-post .post-content p {
+        font-size: 18.7px;
+    }
+
+    .page-id-70 .page-hero {
+        padding: 70px 7% 15px;
+    }
+
+    .page-id-70 .page-content > .page-hero + h1 {
+        padding: 10px 7% 20px;
+        font-size: 44px;
+    }
+
+    .page-id-70 .page-content > .page-hero + h1 + p {
+        padding: 0 7% 70px;
+    }
+
+    .page-id-70 .products-section {
+        padding: 30px 7% 0;
+    }
+
+    .page-id-70 .page-content h2 {
+        padding: 15px 7% 35px;
+        font-size: 33px;
+    }
+
+    .page-id-70 .product-grid {
+        grid-template-columns: 1fr;
+        padding: 0 7% 60px;
+        gap: 25px;
+    }
+
+    .page-id-70 .product-grid .wp-block-image img {
+        height: 280px !important;
+    }
 }
