@@ -818,6 +818,7 @@ article img {
 
 
 
+
 /* =====================================
    AI-REDOVISNING
 ===================================== */
@@ -847,7 +848,7 @@ body.page-id-28 main.page-content,
     box-sizing: border-box;
     width: 100vw;
     margin-left: calc(50% - 50vw);
-    padding: 160px 30px 110px;
+    padding: 90px 30px 110px;
     background-color: #e9e4da !important;
     text-align: left !important;
 }
@@ -855,9 +856,10 @@ body.page-id-28 main.page-content,
 /* Samma vänsterkant och bredd för de tre texterna */
 .ai-report-hero > * {
     display: block;
+    box-sizing: border-box;
     max-width: 1030px;
     width: 100%;
-    margin-left: 0 !important;
+    margin-left: auto !important;
     margin-right: auto !important;
     text-align: left !important;
 }
@@ -876,6 +878,7 @@ body.page-id-28 main.page-content,
 /* AI-redovisning */
 .ai-report-hero h1 {
     display: block;
+    box-sizing: border-box;
     width: 100%;
     max-width: 1030px;
     font-size: clamp(68px, 8vw, 100px);
@@ -884,7 +887,7 @@ body.page-id-28 main.page-content,
     color: #242820;
     margin-top: 0 !important;
     margin-bottom: 40px;
-    margin-left: 0 !important;
+    margin-left: auto !important;
     margin-right: auto !important;
     text-align: left !important;
 }
@@ -933,7 +936,7 @@ body.page-id-28 main.page-content,
     .ai-report-hero {
         width: 100vw;
         margin-left: calc(50% - 50vw);
-        padding: 100px 22px 70px;
+        padding: 70px 22px 70px;
     }
 
     .ai-report-hero h1 {
