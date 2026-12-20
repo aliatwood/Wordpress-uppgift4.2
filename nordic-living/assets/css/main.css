@@ -1462,6 +1462,7 @@ body.page-id-13 .contact-hero p:last-child {
     line-height: 1.8;
 }
 
+
 /* =====================================
    NEDRE DELEN – KONTAKTUPPGIFTER OCH FORMULÄR
 ===================================== */
@@ -1599,12 +1600,23 @@ body.page-id-13 .contact-form-section .wpforms-field-checkbox ul li label {
     margin: 0;
 }
 
+body.page-id-13 .contact-form-section .wpforms-field-checkbox label::before,
+body.page-id-13 .contact-form-section .wpforms-field-checkbox label::after {
+    content: none !important;
+    display: none !important;
+}
+
 /* SKICKA-KNAPP */
 body.page-id-13 .contact-form-section button[type="submit"],
 body.page-id-13 .contact-form-section input[type="submit"] {
-    padding: 15px 32px;
-    border: none;
-    border-radius: 2px;
+    display: inline-block !important;
+    box-sizing: border-box !important;
+    padding: 13px 28px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    line-height: 1.4 !important;
+    border: none !important;
+    border-radius: 3px;
     background-color: #343c32;
     color: #ffffff;
     font-size: 16px;
