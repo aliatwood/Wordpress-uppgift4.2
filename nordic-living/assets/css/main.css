@@ -1387,7 +1387,6 @@ body.single-post main.single-post {
    KONTAKTSIDA – NORDIC LIVING
 ===================================== */
 
-/* Sidans bakgrund och grundlayout */
 body.page-id-13 {
     background-color: #ffffff;
 }
@@ -1400,22 +1399,23 @@ body.page-id-13 main.page-content {
     background-color: #ffffff;
 }
 
-/* Dölj automatiska sidrubriken Kontakt */
+/* Dölj sidrubriken Kontakt */
 body.page-id-13 main.page-content > h1:first-child {
     display: none !important;
 }
 
 /* =====================================
-   INTRODUKTION – FULL BREDD
+   INTRODUKTION – HELA BREDDEN
 ===================================== */
 
 body.page-id-13 .contact-hero {
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
-    width: 100%;
-    max-width: none;
-    margin: 0;
+    position: relative;
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
     padding: 85px 12% 110px;
     background-color: #e9e4da;
 }
@@ -1446,18 +1446,19 @@ body.page-id-13 .contact-hero p:last-child {
 
 /* =====================================
    KONTAKTUPPGIFTER OCH FORMULÄR
+   STÖRRE YTA – OFÖRÄNDRADE TEXTSTORLEKAR
 ===================================== */
 
 body.page-id-13 .contact-section {
     display: flex;
     flex-direction: row;
     align-items: stretch;
-    gap: 75px;
+    gap: 5vw;
     box-sizing: border-box;
-    width: 94%;
-    max-width: 1650px;
-    margin: 0 auto !important;
-    padding: 95px 0 120px;
+    width: 100%;
+    max-width: none;
+    margin: 0 !important;
+    padding: 100px 5vw 120px;
     background-color: #ffffff;
 }
 
@@ -1466,7 +1467,8 @@ body.page-id-13 .contact-section {
 body.page-id-13 .contact-details {
     flex: 1;
     min-width: 0;
-    padding: 0;
+    box-sizing: border-box;
+    padding: 45px 40px;
 }
 
 body.page-id-13 .contact-details p:first-child {
@@ -1480,7 +1482,7 @@ body.page-id-13 .contact-details p:first-child {
 body.page-id-13 .contact-details h2 {
     margin: 0 0 28px;
     color: #343c32;
-    font-size: clamp(40px, 4vw, 54px);
+    font-size: 42px;
     font-weight: 400;
     line-height: 1.2;
 }
@@ -1509,15 +1511,16 @@ body.page-id-13 .contact-details a {
 body.page-id-13 .contact-form-section {
     flex: 1;
     min-width: 0;
+    min-height: 900px;
     box-sizing: border-box;
-    padding: 55px;
+    padding: 55px 5%;
     background-color: #e9e4da;
 }
 
 body.page-id-13 .contact-form-section h2 {
     margin: 0 0 35px;
     color: #343c32;
-    font-size: clamp(38px, 3.5vw, 50px);
+    font-size: 42px;
     font-weight: 400;
     line-height: 1.2;
 }
@@ -1574,7 +1577,7 @@ body.page-id-13 .contact-form-section .wpforms-submit:hover {
    MOBIL
 ===================================== */
 
-@media (max-width: 700px) {
+@media (max-width: 800px) {
 
     body.page-id-13 .contact-hero {
         padding: 60px 25px 75px;
@@ -1590,9 +1593,13 @@ body.page-id-13 .contact-form-section .wpforms-submit:hover {
 
     body.page-id-13 .contact-section {
         flex-direction: column;
-        gap: 55px;
+        gap: 35px;
         width: 100%;
-        padding: 55px 22px 75px;
+        padding: 35px 18px 65px;
+    }
+
+    body.page-id-13 .contact-details {
+        padding: 25px 10px;
     }
 
     body.page-id-13 .contact-details h2 {
@@ -1608,7 +1615,8 @@ body.page-id-13 .contact-form-section .wpforms-submit:hover {
     }
 
     body.page-id-13 .contact-form-section {
-        padding: 30px 22px;
+        min-height: auto;
+        padding: 35px 25px;
     }
 
     body.page-id-13 .contact-form-section h2 {
