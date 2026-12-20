@@ -1221,3 +1221,11 @@ body:has(.news-hero) .news-page-content {
         font-size: 23px;
     }
 }
+
+/* TA BORT EXTRA AVSTÅND UNDER MENYN */
+body:has(.news-hero) main.news-archive {
+    width: 100%;
+    max-width: none;
+    margin: 0 !important;
+    padding: 0 !important;
+}
