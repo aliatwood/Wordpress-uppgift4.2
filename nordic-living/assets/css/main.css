@@ -1400,12 +1400,31 @@ body.page-id-13 main.page-content {
 }
 
 /* Dölj sidrubriken Kontakt */
-body.page-id-13 main.page-content > h1:first-child {
+body.page-id-13 main.page-content > h1,
+body.page-id-13 .wp-block-post-title,
+body.page-id-13 .entry-title {
     display: none !important;
 }
 
 /* =====================================
-   INTRODUKTION – HELA BREDDEN
+   HEADER – SAMMA HÖJD SOM ÖVRIGA SIDOR
+===================================== */
+
+body.page-id-13 .site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    padding: 25px 8%;
+    margin: 0;
+    background-color: #ffffff;
+}
+
+/* =====================================
+   INTRODUKTION – FULL BREDD
 ===================================== */
 
 body.page-id-13 .contact-hero {
@@ -1431,7 +1450,7 @@ body.page-id-13 .contact-hero p:first-child {
 body.page-id-13 .contact-hero h1 {
     margin: 0 0 30px;
     color: #343c32;
-    font-size: clamp(65px, 8vw, 105px);
+    font-size: clamp(58px, 6.5vw, 85px);
     font-weight: 400;
     line-height: 1.1;
 }
@@ -1446,29 +1465,28 @@ body.page-id-13 .contact-hero p:last-child {
 
 /* =====================================
    KONTAKTUPPGIFTER OCH FORMULÄR
-   STÖRRE YTA – OFÖRÄNDRADE TEXTSTORLEKAR
 ===================================== */
 
 body.page-id-13 .contact-section {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
     align-items: stretch;
-    gap: 5vw;
+    gap: 35px;
     box-sizing: border-box;
     width: 100%;
     max-width: none;
     margin: 0 !important;
-    padding: 100px 5vw 120px;
+    padding: 90px 3% 120px;
     background-color: #ffffff;
 }
 
 /* VÄNSTER DEL – KONTAKTUPPGIFTER */
 
 body.page-id-13 .contact-details {
-    flex: 1;
+    width: 100%;
     min-width: 0;
     box-sizing: border-box;
-    padding: 45px 40px;
+    padding: 35px 20px 35px 0;
 }
 
 body.page-id-13 .contact-details p:first-child {
@@ -1509,11 +1527,11 @@ body.page-id-13 .contact-details a {
 /* HÖGER DEL – FORMULÄR */
 
 body.page-id-13 .contact-form-section {
-    flex: 1;
+    width: 100%;
     min-width: 0;
     min-height: 900px;
     box-sizing: border-box;
-    padding: 55px 5%;
+    padding: 55px 6%;
     background-color: #e9e4da;
 }
 
@@ -1579,6 +1597,10 @@ body.page-id-13 .contact-form-section .wpforms-submit:hover {
 
 @media (max-width: 800px) {
 
+    body.page-id-13 .site-header {
+        padding: 20px 6%;
+    }
+
     body.page-id-13 .contact-hero {
         padding: 60px 25px 75px;
     }
@@ -1592,14 +1614,15 @@ body.page-id-13 .contact-form-section .wpforms-submit:hover {
     }
 
     body.page-id-13 .contact-section {
+        display: flex;
         flex-direction: column;
         gap: 35px;
         width: 100%;
-        padding: 35px 18px 65px;
+        padding: 35px 22px 65px;
     }
 
     body.page-id-13 .contact-details {
-        padding: 25px 10px;
+        padding: 25px 0;
     }
 
     body.page-id-13 .contact-details h2 {
