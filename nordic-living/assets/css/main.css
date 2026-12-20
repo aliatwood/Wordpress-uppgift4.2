@@ -1490,7 +1490,7 @@ body.page-id-13 .page-header {
     display: none !important;
 }
 
-/* Header */
+/* Header och meny – minska höjden */
 body.page-id-13 .site-header {
     display: flex;
     justify-content: space-between;
@@ -1499,7 +1499,7 @@ body.page-id-13 .site-header {
     width: 100%;
     min-height: 0;
     height: auto;
-    padding: 25px 8%;
+    padding: 15px 8%;
     margin: 0;
     background-color: #ffffff;
 }
@@ -1541,7 +1541,7 @@ body.page-id-13 .contact-hero p:last-child {
     line-height: 1.8;
 }
 
-/* NEDRE DELEN – NÄSTAN FULL BREDD */
+/* NEDRE DELEN */
 body.page-id-13 .contact-section {
     display: flex !important;
     flex-direction: row !important;
@@ -1564,18 +1564,21 @@ body.page-id-13 .contact-details {
     background-color: #ffffff;
 }
 
+/* H2 och H3 – feta och svarta */
+body.page-id-13 .contact-details h2,
+body.page-id-13 .contact-details h3 {
+    color: #000000 !important;
+    font-weight: 700 !important;
+}
+
 body.page-id-13 .contact-details h2 {
-    color: #343c32;
     font-size: 36px;
-    font-weight: 400;
     line-height: 1.2;
     margin: 0 0 25px;
 }
 
 body.page-id-13 .contact-details h3 {
-    color: #343c32;
     font-size: 21px;
-    font-weight: 500;
     margin: 30px 0 10px;
 }
 
@@ -1591,12 +1594,13 @@ body.page-id-13 .contact-details a {
     text-decoration: underline;
 }
 
-/* FORMULÄRDEL */
+/* FORMULÄR – behåll vänsterkant, minska från höger */
 body.page-id-13 .contact-form-section {
     flex: 1 1 0;
     width: auto;
     min-width: 0;
     min-height: 900px;
+    margin-right: 35px;
     padding: 55px 6%;
     background-color: #e9e4da;
 }
@@ -1658,7 +1662,7 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
 /* MOBIL */
 @media (max-width: 700px) {
     body.page-id-13 .site-header {
-        padding: 20px 22px;
+        padding: 12px 22px;
     }
 
     body.page-id-13 .contact-hero {
@@ -1686,6 +1690,7 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
         width: 100%;
         flex: 1 1 auto;
         min-height: 0;
+        margin-right: 0;
         padding: 25px 0;
     }
 
