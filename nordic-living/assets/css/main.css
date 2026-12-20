@@ -1383,6 +1383,7 @@ body.single-post main.single-post {
 
 
 
+
 /* =====================================
    KONTAKTSIDA – NORDIC LIVING
 ===================================== */
@@ -1408,19 +1409,8 @@ body.page-id-13 .entry-title {
     display: none !important;
 }
 
-/* HEADER – SAMMA HÖJD SOM ÖVRIGA SIDOR */
-body.page-id-13 .site-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    box-sizing: border-box;
-    width: 100%;
-    min-height: 0;
-    height: auto;
-    padding: 15px 8%;
-    margin: 0;
-    background-color: #ffffff;
-}
+/* Kontaktsidan använder nu webbplatsens gemensamma header */
+
 
 /* =====================================
    INTRODUKTION – BEIGE FULLBREDD
@@ -1461,9 +1451,6 @@ body.page-id-13 .contact-hero p:last-child {
     font-size: 21px;
     line-height: 1.8;
 }
-
-
-
 
 
 /* =====================================
@@ -1583,26 +1570,22 @@ body.page-id-13 .contact-form-section textarea {
    SAMTYCKE – CHECKBOX
 ===================================== */
 
-/* Samtyckesfältets avstånd */
 body.page-id-13 .contact-form-section .samtycke-checkbox {
     margin-top: 15px !important;
 }
 
-/* Checkboxens lista */
 body.page-id-13 .contact-form-section .samtycke-checkbox ul {
     list-style: none !important;
     padding: 0 !important;
     margin: 0 !important;
 }
 
-/* Raden med checkbox och text */
 body.page-id-13 .contact-form-section .samtycke-checkbox ul li {
     display: flex !important;
     align-items: flex-start !important;
     gap: 8px !important;
 }
 
-/* Checkbox */
 body.page-id-13 .contact-form-section .samtycke-checkbox ul input[type="checkbox"] {
     display: inline-block !important;
     appearance: auto !important;
@@ -1616,14 +1599,12 @@ body.page-id-13 .contact-form-section .samtycke-checkbox ul input[type="checkbox
     padding: 0 !important;
 }
 
-/* Ta bort dekorativa rutor runt alternativets text */
 body.page-id-13 .contact-form-section .samtycke-checkbox ul label::before,
 body.page-id-13 .contact-form-section .samtycke-checkbox ul label::after {
     display: none !important;
     content: none !important;
 }
 
-/* Samtyckestext */
 body.page-id-13 .contact-form-section .samtycke-checkbox ul label {
     display: inline-block !important;
     line-height: 1.6 !important;
