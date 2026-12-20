@@ -1463,6 +1463,7 @@ body.page-id-13 .contact-hero p:last-child {
 }
 
 
+
 /* =====================================
    NEDRE DELEN – KONTAKTUPPGIFTER OCH FORMULÄR
 ===================================== */
@@ -1584,41 +1585,52 @@ body.page-id-13 .contact-form-section textarea {
     min-height: 160px;
 }
 
-/* CHECKBOX – VISA ENDAST DEN RIKTIGA RUTAN */
-body.page-id-13 .contact-form-section .wpforms-field-checkbox ul {
+/* SAMTYCKE – RIKTAD MOT FÄLTKLASSEN */
+body.page-id-13 .contact-form-section .samtycke-checkbox {
+    margin-top: 15px !important;
+}
+
+body.page-id-13 .contact-form-section .samtycke-checkbox input[type="checkbox"] {
+    appearance: auto !important;
+    -webkit-appearance: checkbox !important;
+    display: inline-block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    position: static !important;
+    width: 18px !important;
+    min-width: 18px !important;
+    height: 18px !important;
+    min-height: 18px !important;
+    margin: 3px 8px 0 0 !important;
+    padding: 0 !important;
+    vertical-align: top !important;
+}
+
+body.page-id-13 .contact-form-section .samtycke-checkbox label::before,
+body.page-id-13 .contact-form-section .samtycke-checkbox label::after {
+    display: none !important;
+    content: none !important;
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+body.page-id-13 .contact-form-section .samtycke-checkbox ul {
     list-style: none !important;
     padding: 0 !important;
     margin: 0 !important;
 }
 
-body.page-id-13 .contact-form-section .wpforms-field-checkbox ul li {
+body.page-id-13 .contact-form-section .samtycke-checkbox ul li {
     display: flex !important;
     align-items: flex-start !important;
     gap: 8px !important;
 }
 
-body.page-id-13 .contact-form-section .wpforms-field-checkbox input[type="checkbox"] {
-    appearance: auto !important;
-    -webkit-appearance: checkbox !important;
-    flex: 0 0 18px !important;
-    width: 18px !important;
-    min-width: 18px !important;
-    height: 18px !important;
-    min-height: 18px !important;
-    margin: 3px 0 0 !important;
-    padding: 0 !important;
-}
-
-body.page-id-13 .contact-form-section .wpforms-field-checkbox label {
+body.page-id-13 .contact-form-section .samtycke-checkbox label {
     display: inline-block !important;
     line-height: 1.6 !important;
     margin: 0 !important;
-}
-
-body.page-id-13 .contact-form-section .wpforms-field-checkbox label::before,
-body.page-id-13 .contact-form-section .wpforms-field-checkbox label::after {
-    display: none !important;
-    content: none !important;
 }
 
 /* SKICKA-KNAPP */
