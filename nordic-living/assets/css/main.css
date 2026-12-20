@@ -1380,3 +1380,176 @@ body.single-post main.single-post {
         font-size: 27px;
     }
 }
+
+
+/* =====================================
+   KONTAKTSIDA – NORDIC LIVING
+===================================== */
+
+/* Sidans bakgrund */
+body.page-id-13 {
+    background-color: #ffffff;
+}
+
+/* Ta bort standardmarginaler runt sidans innehåll */
+body.page-id-13 main.page-content {
+    width: 100%;
+    max-width: none;
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: #ffffff;
+}
+
+/* INTRODUKTION – BEIGE HERO */
+body.page-id-13 .contact-hero {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    background-color: #e9e4da;
+    padding: 70px 23% 100px;
+    margin: 0;
+}
+
+body.page-id-13 .contact-hero p:first-child {
+    font-size: 17px;
+    margin-bottom: 20px;
+    color: #59634f;
+}
+
+body.page-id-13 .contact-hero h1 {
+    font-size: clamp(60px, 8vw, 100px);
+    line-height: 1.1;
+    font-weight: 400;
+    color: #343c32;
+    margin: 0 0 25px;
+}
+
+body.page-id-13 .contact-hero p:last-child {
+    font-size: 20px;
+    line-height: 1.7;
+    color: #55574f;
+    max-width: 650px;
+}
+
+/* KONTAKTUPPGIFTER OCH FORMULÄR */
+body.page-id-13 .contact-section {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 80px;
+    width: 100%;
+    max-width: 1200px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 80px 35px 100px;
+    background-color: #ffffff;
+}
+
+/* Vänster kolumn – kontaktuppgifter */
+body.page-id-13 .contact-details {
+    flex: 1;
+    min-width: 0;
+}
+
+body.page-id-13 .contact-details h2,
+body.page-id-13 .contact-form-section h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    font-weight: 400;
+    color: #343c32;
+    margin: 0 0 20px;
+}
+
+body.page-id-13 .contact-details h3 {
+    font-size: 21px;
+    font-weight: 500;
+    color: #343c32;
+    margin: 30px 0 8px;
+}
+
+body.page-id-13 .contact-details p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #55574f;
+    margin: 0 0 8px;
+}
+
+body.page-id-13 .contact-details a {
+    color: #59634f;
+    text-decoration: underline;
+}
+
+/* Höger kolumn – formulär */
+body.page-id-13 .contact-form-section {
+    flex: 1;
+    min-width: 0;
+}
+
+body.page-id-13 .contact-form-section .wpforms-container {
+    width: 100%;
+    margin-top: 25px;
+}
+
+body.page-id-13 .contact-form-section .wpforms-field-label {
+    color: #343c32;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+body.page-id-13 .contact-form-section input,
+body.page-id-13 .contact-form-section textarea,
+body.page-id-13 .contact-form-section select {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #d5d1c8;
+    border-radius: 2px;
+    padding: 13px;
+    background-color: #ffffff;
+    color: #343c32;
+}
+
+body.page-id-13 .contact-form-section button[type="submit"] {
+    background-color: #343c32;
+    color: #ffffff;
+    border: none;
+    border-radius: 3px;
+    padding: 15px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+body.page-id-13 .contact-form-section button[type="submit"]:hover {
+    background-color: #59634f;
+}
+
+/* MOBIL */
+@media (max-width: 700px) {
+    body.page-id-13 .contact-hero {
+        padding: 55px 25px 70px;
+    }
+
+    body.page-id-13 .contact-hero h1 {
+        font-size: 48px;
+    }
+
+    body.page-id-13 .contact-hero p:last-child {
+        font-size: 17px;
+    }
+
+    body.page-id-13 .contact-section {
+        flex-direction: column;
+        gap: 50px;
+        padding: 55px 25px 70px;
+    }
+
+    body.page-id-13 .contact-details,
+    body.page-id-13 .contact-form-section {
+        width: 100%;
+    }
+
+    body.page-id-13 .contact-details h2,
+    body.page-id-13 .contact-form-section h2 {
+        font-size: 31px;
+    }
+}
