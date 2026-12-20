@@ -1697,3 +1697,22 @@ body.page-id-13 .contact-form-section
     display: none !important;
 }
 
+@media (min-width: 701px) {
+    body .site-header {
+        box-sizing: border-box;
+        height: 96px;
+        padding-top: 0;
+        padding-bottom: 0;
+        flex-shrink: 0;
+    }
+
+    body .main-navigation ul {
+        flex-wrap: nowrap;
+    }
+
+    body .main-navigation a,
+    body .site-logo {
+        white-space: nowrap;
+        line-height: 1.6;
+    }
+}
