@@ -1465,17 +1465,10 @@ body.page-id-13 .contact-hero p:last-child {
 
 
 
+
 /* =====================================
    NEDRE DELEN – KONTAKTUPPGIFTER OCH FORMULÄR
 ===================================== */
-
-/* MENY – SAMMA HÖJD SOM ÖVRIGA SIDOR */
-body.page-id-13 .site-header {
-    box-sizing: border-box !important;
-    padding: 25px 8% !important;
-    min-height: 0 !important;
-    height: auto !important;
-}
 
 /* KONTAKTSEKTION */
 body.page-id-13 .contact-section {
@@ -1590,18 +1583,9 @@ body.page-id-13 .contact-form-section textarea {
    SAMTYCKE – CHECKBOX
 ===================================== */
 
-/* Dölj eventuell extra checkbox direkt i fältets huvudnivå */
-body.page-id-13 .contact-form-section .samtycke-checkbox > input[type="checkbox"] {
-    display: none !important;
-}
-
-/* Ta bort eventuell extra ruta vid rubriken Samtycke */
-body.page-id-13 .contact-form-section .samtycke-checkbox > .wpforms-field-label::before,
-body.page-id-13 .contact-form-section .samtycke-checkbox > .wpforms-field-label::after,
-body.page-id-13 .contact-form-section .samtycke-checkbox > label::before,
-body.page-id-13 .contact-form-section .samtycke-checkbox > label::after {
-    display: none !important;
-    content: none !important;
+/* Samtyckesfältets avstånd */
+body.page-id-13 .contact-form-section .samtycke-checkbox {
+    margin-top: 15px !important;
 }
 
 /* Checkboxens lista */
@@ -1611,14 +1595,14 @@ body.page-id-13 .contact-form-section .samtycke-checkbox ul {
     margin: 0 !important;
 }
 
-/* Raden med den riktiga checkboxen */
+/* Raden med checkbox och text */
 body.page-id-13 .contact-form-section .samtycke-checkbox ul li {
     display: flex !important;
     align-items: flex-start !important;
     gap: 8px !important;
 }
 
-/* Behåll den riktiga checkboxen */
+/* Checkbox */
 body.page-id-13 .contact-form-section .samtycke-checkbox ul input[type="checkbox"] {
     display: inline-block !important;
     appearance: auto !important;
@@ -1632,7 +1616,7 @@ body.page-id-13 .contact-form-section .samtycke-checkbox ul input[type="checkbox
     padding: 0 !important;
 }
 
-/* Ta bort dekorativa rutor runt själva alternativets text */
+/* Ta bort dekorativa rutor runt alternativets text */
 body.page-id-13 .contact-form-section .samtycke-checkbox ul label::before,
 body.page-id-13 .contact-form-section .samtycke-checkbox ul label::after {
     display: none !important;
@@ -1674,12 +1658,6 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
 
 @media (max-width: 700px) {
 
-    body.page-id-13 .site-header {
-        padding: 25px 8% !important;
-        min-height: 0 !important;
-        height: auto !important;
-    }
-
     body.page-id-13 .contact-hero {
         padding: 60px 30px 75px;
     }
@@ -1714,3 +1692,4 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
         font-size: 30px;
     }
 }
+
