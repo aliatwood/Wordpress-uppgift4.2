@@ -1467,6 +1467,15 @@ body.page-id-13 .contact-hero p:last-child {
    NEDRE DELEN – KONTAKTUPPGIFTER OCH FORMULÄR
 ===================================== */
 
+/* MENY – SAMMA HÖJD SOM ÖVRIGA SIDOR */
+body.page-id-13 .site-header {
+    box-sizing: border-box !important;
+    padding: 25px 8% !important;
+    min-height: 0 !important;
+    height: auto !important;
+}
+
+/* KONTAKTSEKTION */
 body.page-id-13 .contact-section {
     display: flex !important;
     flex-direction: row !important;
@@ -1575,35 +1584,41 @@ body.page-id-13 .contact-form-section textarea {
     min-height: 160px;
 }
 
-/* SAMTYCKESRUTA */
+/* CHECKBOX – VISA ENDAST DEN RIKTIGA RUTAN */
+body.page-id-13 .contact-form-section .wpforms-field-checkbox ul {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+body.page-id-13 .contact-form-section .wpforms-field-checkbox ul li {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+}
+
 body.page-id-13 .contact-form-section .wpforms-field-checkbox input[type="checkbox"] {
     appearance: auto !important;
     -webkit-appearance: checkbox !important;
+    flex: 0 0 18px !important;
     width: 18px !important;
     min-width: 18px !important;
     height: 18px !important;
     min-height: 18px !important;
+    margin: 3px 0 0 !important;
     padding: 0 !important;
-    margin: 3px 8px 0 0 !important;
-    vertical-align: top;
 }
 
-body.page-id-13 .contact-form-section .wpforms-field-checkbox ul li {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-}
-
-body.page-id-13 .contact-form-section .wpforms-field-checkbox ul li label {
-    display: inline-block;
-    line-height: 1.6;
-    margin: 0;
+body.page-id-13 .contact-form-section .wpforms-field-checkbox label {
+    display: inline-block !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
 }
 
 body.page-id-13 .contact-form-section .wpforms-field-checkbox label::before,
 body.page-id-13 .contact-form-section .wpforms-field-checkbox label::after {
-    content: none !important;
     display: none !important;
+    content: none !important;
 }
 
 /* SKICKA-KNAPP */
@@ -1635,7 +1650,9 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
 @media (max-width: 700px) {
 
     body.page-id-13 .site-header {
-        padding: 25px 8%;
+        padding: 25px 8% !important;
+        min-height: 0 !important;
+        height: auto !important;
     }
 
     body.page-id-13 .contact-hero {
