@@ -1391,7 +1391,9 @@ body.page-id-13 {
     background-color: #ffffff;
 }
 
+/* HUVUDINNEHÅLL */
 body.page-id-13 main.page-content {
+    box-sizing: border-box;
     width: 100%;
     max-width: none;
     margin: 0 !important;
@@ -1399,17 +1401,14 @@ body.page-id-13 main.page-content {
     background-color: #ffffff;
 }
 
-/* Dölj sidrubriken Kontakt */
+/* DÖLJ WORDPRESS AUTOMATISKA SIDRUBRIK */
 body.page-id-13 main.page-content > h1,
 body.page-id-13 .wp-block-post-title,
 body.page-id-13 .entry-title {
     display: none !important;
 }
 
-/* =====================================
-   HEADER – SAMMA HÖJD SOM ÖVRIGA SIDOR
-===================================== */
-
+/* HEADER – SAMMA HÖJD SOM ÖVRIGA SIDOR */
 body.page-id-13 .site-header {
     display: flex;
     justify-content: space-between;
@@ -1424,7 +1423,7 @@ body.page-id-13 .site-header {
 }
 
 /* =====================================
-   INTRODUKTION – FULL BREDD
+   INTRODUKTION – BEIGE FULLBREDD
 ===================================== */
 
 body.page-id-13 .contact-hero {
@@ -1463,89 +1462,24 @@ body.page-id-13 .contact-hero p:last-child {
     line-height: 1.8;
 }
 
-/* =========================================
-   KONTAKTSIDA
-========================================= */
+/* =====================================
+   NEDRE DELEN – KONTAKTUPPGIFTER OCH FORMULÄR
+===================================== */
 
-body.page-id-13 {
-    background-color: #ffffff;
-}
-
-body.page-id-13 main.contact-page {
-    box-sizing: border-box;
-    width: 100%;
-    max-width: none;
-    margin: 0 !important;
-    padding: 0 !important;
-    background-color: #ffffff;
-}
-
-/* HEADER OCH MENY */
-body.page-id-13 .site-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    box-sizing: border-box;
-    width: 100%;
-    min-height: 0;
-    height: auto;
-    padding: 25px 8%;
-    margin: 0;
-    background-color: #ffffff;
-}
-
-/* INTRO */
-body.page-id-13 .contact-hero {
-    display: flex;
-    flex-direction: column;
-    box-sizing: border-box;
-    position: relative;
-    width: 100vw !important;
-    max-width: none !important;
-    margin-left: calc(50% - 50vw) !important;
-    padding: 85px 18% 110px;
-    background-color: #e9e4da;
-}
-
-body.page-id-13 .contact-hero p:first-child {
-    margin: 0 0 25px;
-    color: #77776e;
-    font-size: 17px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-body.page-id-13 .contact-hero h1 {
-    margin: 0 0 30px;
-    color: #343c32;
-    font-size: clamp(58px, 6.5vw, 85px);
-    font-weight: 400;
-    line-height: 1.1;
-}
-
-body.page-id-13 .contact-hero p:last-child {
-    max-width: 750px;
-    margin: 0;
-    color: #55574f;
-    font-size: 21px;
-    line-height: 1.8;
-}
-
-/* NEDRE DELEN */
 body.page-id-13 .contact-section {
     display: flex !important;
     flex-direction: row !important;
     align-items: flex-start;
-    gap: 55px;
+    gap: 45px;
     box-sizing: border-box;
     width: 96vw !important;
     max-width: none !important;
     margin-left: calc(50% - 48vw) !important;
-    padding: 85px 5% 110px;
+    padding: 85px 4% 110px;
     background-color: #ffffff;
 }
 
-/* KONTAKTUPPGIFTER */
+/* KONTAKTUPPGIFTER – VÄNSTER */
 body.page-id-13 .contact-details {
     flex: 0 0 40%;
     width: 40%;
@@ -1554,7 +1488,6 @@ body.page-id-13 .contact-details {
     background-color: #ffffff;
 }
 
-/* H2 OCH H3 – FETA OCH SVARTA */
 body.page-id-13 .contact-details h2,
 body.page-id-13 .contact-details h3 {
     color: #000000 !important;
@@ -1584,14 +1517,12 @@ body.page-id-13 .contact-details a {
     text-decoration: underline;
 }
 
-/* FORMULÄR – MINDRE BREDD FRÅN HÖGER */
+/* FORMULÄR – HÖGER */
 body.page-id-13 .contact-form-section {
     flex: 1 1 0;
     width: auto;
     min-width: 0;
-    min-height: 900px;
-    margin-right: 65px;
-    padding: 55px 6%;
+    padding: 55px 5%;
     background-color: #e9e4da;
 }
 
@@ -1616,7 +1547,8 @@ body.page-id-13 .contact-form-section .wpforms-field-label {
     margin-bottom: 9px;
 }
 
-body.page-id-13 .contact-form-section input,
+/* TEXTFÄLT OCH DROPDOWN */
+body.page-id-13 .contact-form-section input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
 body.page-id-13 .contact-form-section textarea,
 body.page-id-13 .contact-form-section select {
     box-sizing: border-box;
@@ -1629,10 +1561,45 @@ body.page-id-13 .contact-form-section select {
     font-size: 16px;
 }
 
+/* DROPDOWN */
+body.page-id-13 .contact-form-section select {
+    height: 52px !important;
+    min-height: 52px !important;
+    line-height: normal !important;
+    padding: 10px 16px !important;
+}
+
+/* MEDDELANDE */
 body.page-id-13 .contact-form-section textarea {
     min-height: 160px;
 }
 
+/* SAMTYCKESRUTA */
+body.page-id-13 .contact-form-section .wpforms-field-checkbox input[type="checkbox"] {
+    appearance: auto !important;
+    -webkit-appearance: checkbox !important;
+    width: 18px !important;
+    min-width: 18px !important;
+    height: 18px !important;
+    min-height: 18px !important;
+    padding: 0 !important;
+    margin: 3px 8px 0 0 !important;
+    vertical-align: top;
+}
+
+body.page-id-13 .contact-form-section .wpforms-field-checkbox ul li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+body.page-id-13 .contact-form-section .wpforms-field-checkbox ul li label {
+    display: inline-block;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* SKICKA-KNAPP */
 body.page-id-13 .contact-form-section button[type="submit"],
 body.page-id-13 .contact-form-section input[type="submit"] {
     padding: 15px 32px;
@@ -1649,10 +1616,14 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
     background-color: #59634f;
 }
 
-/* MOBIL */
+/* =====================================
+   MOBIL
+===================================== */
+
 @media (max-width: 700px) {
+
     body.page-id-13 .site-header {
-        padding: 12px 22px;
+        padding: 25px 8%;
     }
 
     body.page-id-13 .contact-hero {
@@ -1677,10 +1648,10 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
 
     body.page-id-13 .contact-details,
     body.page-id-13 .contact-form-section {
+        box-sizing: border-box;
         width: 100%;
         flex: 1 1 auto;
         min-height: 0;
-        margin-right: 0;
         padding: 25px 0;
     }
 
