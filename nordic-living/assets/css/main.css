@@ -1492,6 +1492,15 @@ body.page-id-13 .contact-hero p:last-child {
     }
 }
 
+
+/* =====================================
+   KONTAKTSIDA – NEDRE DELEN OCH HEADER
+===================================== */
+
+/* HEADER
+   Kontaktsidan använder den gemensamma .site-header-regeln.
+   Ingen separat headerregel behövs här. */
+
 /* =====================================
    NEDRE DELEN – KONTAKTUPPGIFTER OCH FORMULÄR
 ===================================== */
@@ -1720,3 +1729,4 @@ body.page-id-13 .contact-form-section
     content: none !important;
     display: none !important;
 }
+
