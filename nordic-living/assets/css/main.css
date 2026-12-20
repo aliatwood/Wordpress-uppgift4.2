@@ -1482,8 +1482,11 @@ body.page-id-13 main.page-content {
 
 /* Dölj automatiska sidtiteln Kontakt */
 body.page-id-13 main.page-content > h1,
+body.page-id-13 main.page-content > .wp-block-post-title,
 body.page-id-13 .wp-block-post-title,
-body.page-id-13 .entry-title {
+body.page-id-13 .entry-title,
+body.page-id-13 .entry-header,
+body.page-id-13 .page-header {
     display: none !important;
 }
 
@@ -1538,26 +1541,26 @@ body.page-id-13 .contact-hero p:last-child {
     line-height: 1.8;
 }
 
-/* NEDRE DELEN – KONTAKTUPPGIFTER OCH FORMULÄR */
+/* NEDRE DELEN – NÄSTAN FULL BREDD */
 body.page-id-13 .contact-section {
     display: flex !important;
     flex-direction: row !important;
     align-items: flex-start;
-    gap: 65px;
+    gap: 55px;
     box-sizing: border-box;
-    width: 90%;
-    max-width: 1450px;
-    margin: 0 auto !important;
-    padding: 75px 0 100px;
+    width: 96vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 48vw) !important;
+    padding: 85px 5% 110px;
     background-color: #ffffff;
 }
 
 /* KONTAKTUPPGIFTER */
 body.page-id-13 .contact-details {
-    flex: 0 0 35%;
-    width: 35%;
+    flex: 0 0 40%;
+    width: 40%;
     min-width: 0;
-    padding: 25px 10px 35px 0;
+    padding: 25px 15px 35px 0;
     background-color: #ffffff;
 }
 
@@ -1593,8 +1596,8 @@ body.page-id-13 .contact-form-section {
     flex: 1 1 0;
     width: auto;
     min-width: 0;
-    min-height: 0;
-    padding: 45px 5%;
+    min-height: 900px;
+    padding: 55px 6%;
     background-color: #e9e4da;
 }
 
@@ -1654,7 +1657,6 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
 
 /* MOBIL */
 @media (max-width: 700px) {
-
     body.page-id-13 .site-header {
         padding: 20px 22px;
     }
@@ -1673,7 +1675,8 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
 
     body.page-id-13 .contact-section {
         flex-direction: column !important;
-        width: 100%;
+        width: 100% !important;
+        margin-left: 0 !important;
         gap: 35px;
         padding: 40px 22px 65px;
     }
@@ -1682,6 +1685,7 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
     body.page-id-13 .contact-form-section {
         width: 100%;
         flex: 1 1 auto;
+        min-height: 0;
         padding: 25px 0;
     }
 
