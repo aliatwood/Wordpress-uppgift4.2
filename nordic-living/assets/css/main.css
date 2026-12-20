@@ -1266,13 +1266,19 @@ body:has(.news-hero) main.news-archive {
    ENSKILDA NYHETSINLÄGG
 ===================================== */
 
-/* Vit bakgrund på hela inläggssidan */
+/* Beige sidbakgrund */
 body.single-post {
-    background-color: #ffffff !important;
+    background-color: #e9e4da !important;
 }
 
-/* Återställ header och footer till full bredd */
-body.single-post .site-header,
+/* Behåll header och footer som tidigare */
+body.single-post .site-header {
+    background-color: #ffffff !important;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
 body.single-post .site-footer {
     width: 100%;
     max-width: none;
@@ -1286,7 +1292,7 @@ body.single-post main.single-post {
     max-width: none;
     margin: 0 auto !important;
     padding: 65px 25px 80px !important;
-    background-color: #ffffff !important;
+    background-color: #e9e4da !important;
     color: #343c32;
 }
 
@@ -1308,8 +1314,8 @@ body.single-post main.single-post {
 
 /* Datum */
 .single-post article > p {
-    font-size: 16px;
-    color: #858579;
+    font-size: 20px;
+    color: #77776e;
     margin-bottom: 30px;
 }
 
@@ -1320,7 +1326,7 @@ body.single-post main.single-post {
     height: auto;
     max-height: 550px;
     object-fit: cover;
-    margin: 0 0 45px;
+    margin: 0 0 60px;
 }
 
 /* Brödtext */
@@ -1354,7 +1360,7 @@ body.single-post main.single-post {
     }
 
     .single-post article > img {
-        margin-bottom: 30px;
+        margin-bottom: 40px;
     }
 
     .single-post .post-content p {
