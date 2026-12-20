@@ -1247,3 +1247,17 @@ body:has(.news-hero) main.news-archive {
     background-color: #59634f;
     color: #ffffff !important;
 }
+
+/* NYHETER – JÄMNA KORT OCH KNAPPAR */
+.news-grid {
+    align-items: stretch;
+}
+
+.news-grid > .wp-block-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.news-grid > .wp-block-column > p:last-child {
+    margin-top: auto;
+}
