@@ -29,7 +29,7 @@ function nordic_living_styles() {
 		'nordic-living-style',
 		get_template_directory_uri() . '/assets/css/main.css',
 		array(),
-		'1.1'
+		'1.2'
 	);
 }
 add_action( 'wp_enqueue_scripts', 'nordic_living_styles' );

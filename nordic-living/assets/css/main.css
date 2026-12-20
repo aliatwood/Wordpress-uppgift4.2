@@ -1697,22 +1697,19 @@ body.page-id-13 .contact-form-section
     display: none !important;
 }
 
-@media (min-width: 701px) {
-    body .site-header {
-        box-sizing: border-box;
-        height: 96px;
-        padding-top: 0;
-        padding-bottom: 0;
-        flex-shrink: 0;
-    }
 
-    body .main-navigation ul {
-        flex-wrap: nowrap;
-    }
 
-    body .main-navigation a,
-    body .site-logo {
-        white-space: nowrap;
-        line-height: 1.6;
-    }
+
+
+body.page-id-13 main.contact-page {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: #ffffff;
+}
+
+body.page-id-13 main.contact-page > h1 {
+    display: none !important;
 }
