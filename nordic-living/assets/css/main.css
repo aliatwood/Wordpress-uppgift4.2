@@ -975,7 +975,33 @@ body:has(.news-hero) .news-page-content {
 
 /* MENY – SAMMA HÖJD SOM ÖVRIGA SIDOR */
 body:has(.news-hero) .site-header {
-    padding: 25px 8%;
+    box-sizing: border-box;
+    display: flex;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 25px 8% !important;
+    margin: 0 !important;
+    align-items: center !important;
+}
+
+body:has(.news-hero) .site-header .site-logo,
+body:has(.news-hero) .site-header .main-navigation {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    line-height: normal !important;
+}
+
+body:has(.news-hero) .site-header .site-logo {
+    display: block;
+}
+
+body:has(.news-hero) .site-header .main-navigation ul {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
 }
 
 /* INTRODUKTION – BEIGE FULLBREDD */
@@ -1169,7 +1195,7 @@ body:has(.news-hero) .site-header {
 /* MOBIL */
 @media (max-width: 700px) {
     body:has(.news-hero) .site-header {
-        padding: 25px 8%;
+        padding: 25px 8% !important;
     }
 
     .news-hero {
