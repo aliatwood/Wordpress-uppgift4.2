@@ -958,15 +958,17 @@ body.page-id-28 .ai-report-page {
 }
 
 
+
 /* =====================================
    NYHETER – UPPGIFT 4.2
 ===================================== */
 
 /* HELA SIDAN – VIT BAKGRUND */
-body.page-id-XX,
-body.page-id-XX main,
-.news-archive,
-.news-page-content {
+body:has(.news-hero),
+body:has(.news-hero) main,
+body:has(.news-hero) .news-page-content,
+body:has(.news-hero) .news-heading,
+body:has(.news-hero) .news-grid {
     background-color: #fff !important;
 }
 
@@ -983,7 +985,7 @@ body.page-id-XX main,
     text-align: left !important;
 }
 
-/* GEMENSAM VÄNSTERKANT */
+/* GEMENSAM VÄNSTERKANT – SAMMA SOM AI-REDOVISNING */
 .news-hero > *,
 .news-hero .wp-block-group__inner-container > * {
     box-sizing: border-box;
@@ -1032,11 +1034,12 @@ body.page-id-XX main,
 
 /* RUBRIKEN AKTUELLT HOS OSS */
 .news-heading {
+    box-sizing: border-box;
     max-width: 1200px;
     margin: 0 auto;
     padding: 75px 30px 35px;
     text-align: center;
-    background-color: #fff;
+    background-color: #fff !important;
 }
 
 .news-heading p {
@@ -1056,12 +1059,13 @@ body.page-id-XX main,
 
 /* TRE NYHETSKORT */
 .news-grid {
+    box-sizing: border-box;
     max-width: 1200px;
     margin: 0 auto;
     padding: 20px 30px 90px;
     gap: 30px;
     align-items: flex-start;
-    background-color: #fff;
+    background-color: #fff !important;
 }
 
 .news-grid > .wp-block-column {
