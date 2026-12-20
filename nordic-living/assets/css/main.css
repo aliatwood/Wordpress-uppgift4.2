@@ -1459,39 +1459,6 @@ body.page-id-13 .contact-hero p:last-child {
    KONTAKTSIDA – NEDRE DELEN OCH HEADER
 ===================================== */
 
-/* HEADER – SAMMA HÖJD SOM ÖVRIGA SIDOR */
-@media (min-width: 701px) {
-    body.page-id-13 header.site-header {
-        display: flex !important;
-        justify-content: space-between !important;
-        align-items: center !important;
-        box-sizing: border-box !important;
-        width: 100% !important;
-        height: 96.4px !important;
-        min-height: 96.4px !important;
-        max-height: 96.4px !important;
-        padding: 0 8% !important;
-        margin: 0 !important;
-        background-color: #ffffff !important;
-    }
-
-    body.page-id-13 header.site-header .site-logo,
-    body.page-id-13 header.site-header .main-navigation {
-        margin-top: 0 !important;
-        margin-bottom: 0 !important;
-    }
-}
-
-/* MOBIL HEADER */
-@media (max-width: 700px) {
-    body.page-id-13 header.site-header {
-        height: auto !important;
-        min-height: 0 !important;
-        max-height: none !important;
-        padding: 25px 8% !important;
-    }
-}
-
 
 /* =====================================
    KONTAKTSIDA – NEDRE DELEN OCH HEADER
