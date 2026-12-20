@@ -12,6 +12,8 @@ get_header();
 
 <main class="news-archive">
 
+<p style="color:red;">TEST – NY SIDMALL</p>
+
     <?php
     while ( have_posts() ) :
         the_post();
