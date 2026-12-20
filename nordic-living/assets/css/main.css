@@ -973,7 +973,12 @@ body:has(.news-hero) .news-page-content {
     background-color: #fff !important;
 }
 
-/* INTRODUKTION – ENDAST BEIGE DEL */
+/* MENY – SAMMA HÖJD SOM ÖVRIGA SIDOR */
+body:has(.news-hero) .site-header {
+    padding: 25px 8%;
+}
+
+/* INTRODUKTION – BEIGE FULLBREDD */
 .news-hero {
     box-sizing: border-box;
     display: flow-root;
@@ -1015,7 +1020,7 @@ body:has(.news-hero) .news-page-content {
     box-sizing: border-box;
     width: 100%;
     max-width: 1030px;
-    font-size: clamp(68px, 8vw, 100px);
+    font-size: clamp(58px, 7vw, 86px);
     font-weight: 400;
     line-height: 1.1;
     color: #242820;
@@ -1033,18 +1038,27 @@ body:has(.news-hero) .news-page-content {
     text-align: left !important;
 }
 
-/* RUBRIKEN AKTUELLT HOS OSS – VIT */
+/* RUBRIKEN AKTUELLT HOS OSS – CENTRERAD */
 .news-heading {
     box-sizing: border-box;
     display: flow-root;
     width: 100%;
-    max-width: 1200px;
+    max-width: 1320px;
     margin: 0 auto;
     padding: 75px 30px 35px;
-    text-align: center;
+    text-align: center !important;
     background-color: #fff !important;
 }
 
+.news-heading > *,
+.news-heading .wp-block-group__inner-container > * {
+    width: 100%;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* NORDIC LIVING */
 .news-heading p {
     font-size: 16px;
     letter-spacing: 4px;
@@ -1053,27 +1067,42 @@ body:has(.news-hero) .news-page-content {
     margin-bottom: 18px;
 }
 
+/* AKTUELLT HOS OSS */
 .news-heading h2 {
     font-size: 42px;
     font-weight: 400;
     color: #343c32;
     margin: 0;
+    text-align: center !important;
 }
 
-/* TRE NYHETSKORT – VIT */
+/* TRE NYHETSKORT */
 .news-grid {
     box-sizing: border-box;
     display: flex;
-    max-width: 1200px;
+    max-width: 1320px;
     margin: 0 auto;
     padding: 20px 30px 90px;
     gap: 30px;
-    align-items: flex-start;
+    align-items: stretch;
     background-color: #fff !important;
 }
 
+/* VARJE KOLUMN – EGEN LJUS BAKGRUND */
 .news-grid > .wp-block-column {
+    box-sizing: border-box;
     min-width: 0;
+    padding: 20px;
+    background-color: #f8f7f3;
+    border-radius: 4px;
+    box-shadow: 0 4px 18px rgba(52, 60, 50, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* KORTET RÖR SIG VID HOVRING */
+.news-grid > .wp-block-column:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(52, 60, 50, 0.12);
 }
 
 /* BILDER */
@@ -1083,6 +1112,20 @@ body:has(.news-hero) .news-page-content {
     aspect-ratio: 4 / 3;
     object-fit: cover;
     margin-bottom: 22px;
+    transition: transform 0.4s ease;
+}
+
+/* BILDEN ZOOMAR LITE VID HOVRING */
+.news-grid .wp-block-image {
+    overflow: hidden;
+}
+
+.news-grid .wp-block-image img {
+    transition: transform 0.4s ease;
+}
+
+.news-grid > .wp-block-column:hover .wp-block-image img {
+    transform: scale(1.04);
 }
 
 /* DATUM */
@@ -1125,6 +1168,10 @@ body:has(.news-hero) .news-page-content {
 
 /* MOBIL */
 @media (max-width: 700px) {
+    body:has(.news-hero) .site-header {
+        padding: 25px 8%;
+    }
+
     .news-hero {
         width: 100vw;
         margin-left: calc(50% - 50vw);
@@ -1132,7 +1179,7 @@ body:has(.news-hero) .news-page-content {
     }
 
     .news-hero h1 {
-        font-size: 48px;
+        font-size: 44px;
         margin-bottom: 30px !important;
     }
 
@@ -1154,8 +1201,15 @@ body:has(.news-hero) .news-page-content {
     }
 
     .news-grid {
+        display: flex;
+        flex-direction: column;
         padding: 15px 22px 60px;
-        gap: 40px;
+        gap: 30px;
+    }
+
+    .news-grid > .wp-block-column {
+        width: 100%;
+        padding: 18px;
     }
 
     .news-grid h3 {
