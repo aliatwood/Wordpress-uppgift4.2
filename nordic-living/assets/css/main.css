@@ -1266,12 +1266,11 @@ body:has(.news-hero) main.news-archive {
    ENSKILDA NYHETSINLÄGG
 ===================================== */
 
-/* Beige sidbakgrund */
 body.single-post {
     background-color: #e9e4da !important;
 }
 
-/* Behåll header och footer som tidigare */
+/* Header och footer */
 body.single-post .site-header {
     background-color: #ffffff !important;
     width: 100%;
@@ -1285,7 +1284,7 @@ body.single-post .site-footer {
     margin: 0;
 }
 
-/* Själva innehållet */
+/* Sidans innehåll */
 body.single-post main.single-post {
     box-sizing: border-box;
     width: 100%;
@@ -1313,41 +1312,42 @@ body.single-post main.single-post {
 }
 
 /* Datum */
-.single-post article > p {
+.single-post article .post-date {
     font-size: 20px;
     color: #77776e;
-    margin-bottom: 30px;
+    margin: 0 0 30px;
 }
 
-/* Utvald bild */
-.single-post article figure.wp-block-post-featured-image,
-.single-post article .wp-post-image,
-.single-post article > img {
+/* Bildbehållare – samma storlek för alla inlägg */
+.single-post .post-featured-image {
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    margin: 0 0 60px;
+}
+
+.single-post .post-featured-image img {
     display: block;
     width: 100%;
-    height: auto;
-    max-height: 550px;
+    height: 100%;
     object-fit: cover;
-    margin-bottom: 0 !important;
+    object-position: center;
 }
 
-/* Brödtext – avstånd ovanför första stycket */
+/* Brödtext */
 .single-post article .post-content {
     display: flow-root;
+    width: 100%;
     max-width: 760px;
     margin: 0 auto !important;
-    padding-top: 60px !important;
-}
-
-.single-post article .post-content > p:first-child {
-    margin-top: 0 !important;
+    padding: 0 !important;
 }
 
 .single-post .post-content p {
     font-size: 19px;
     line-height: 1.9;
     color: #55574f;
-    margin-bottom: 25px;
+    margin: 0 0 25px;
 }
 
 .single-post .post-content h2 {
@@ -1367,8 +1367,9 @@ body.single-post main.single-post {
         font-size: 38px;
     }
 
-    .single-post article .post-content {
-        padding-top: 40px !important;
+    .single-post .post-featured-image {
+        height: 280px;
+        margin-bottom: 40px;
     }
 
     .single-post .post-content p {
