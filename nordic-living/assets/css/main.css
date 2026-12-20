@@ -957,7 +957,6 @@ body.page-id-28 .ai-report-page {
     }
 }
 
-
 /* =====================================
    NYHETER – UPPGIFT 4.2
 ===================================== */
@@ -973,13 +972,14 @@ body:has(.news-hero) .news-page-content {
     background-color: #fff !important;
 }
 
-/* MENY – SAMMA HÖJD SOM ÖVRIGA SIDOR */
+/* MENY – FAST HÖJD */
 body:has(.news-hero) .site-header {
     box-sizing: border-box;
     display: flex;
-    height: auto !important;
-    min-height: 0 !important;
-    padding: 25px 8% !important;
+    height: 76px !important;
+    min-height: 76px !important;
+    max-height: 76px !important;
+    padding: 0 8% !important;
     margin: 0 !important;
     align-items: center !important;
 }
@@ -991,10 +991,6 @@ body:has(.news-hero) .site-header .main-navigation {
     padding-top: 0 !important;
     padding-bottom: 0 !important;
     line-height: normal !important;
-}
-
-body:has(.news-hero) .site-header .site-logo {
-    display: block;
 }
 
 body:has(.news-hero) .site-header .main-navigation ul {
@@ -1069,7 +1065,7 @@ body:has(.news-hero) .site-header .main-navigation ul {
     box-sizing: border-box;
     display: flow-root;
     width: 100%;
-    max-width: 1320px;
+    max-width: none;
     margin: 0 auto;
     padding: 75px 30px 35px;
     text-align: center !important;
@@ -1102,23 +1098,27 @@ body:has(.news-hero) .site-header .main-navigation ul {
     text-align: center !important;
 }
 
-/* TRE NYHETSKORT */
+/* TRE NYHETSKORT – NÄSTAN HELA SIDBREDDEN */
 .news-grid {
     box-sizing: border-box;
     display: flex;
-    max-width: 1320px;
-    margin: 0 auto;
-    padding: 20px 30px 90px;
+    width: 96vw;
+    max-width: 1600px;
+    margin-left: calc(50% - 48vw);
+    margin-right: 0;
+    padding: 20px 0 90px;
     gap: 30px;
     align-items: stretch;
     background-color: #fff !important;
 }
 
-/* VARJE KOLUMN – EGEN LJUS BAKGRUND */
+/* TRE LIKA BREDA KOLUMNER */
 .news-grid > .wp-block-column {
     box-sizing: border-box;
+    flex: 1 1 0;
+    width: 0;
     min-width: 0;
-    padding: 20px;
+    padding: 24px;
     background-color: #f8f7f3;
     border-radius: 4px;
     box-shadow: 0 4px 18px rgba(52, 60, 50, 0.06);
@@ -1141,7 +1141,7 @@ body:has(.news-hero) .site-header .main-navigation ul {
     transition: transform 0.4s ease;
 }
 
-/* BILDEN ZOOMAR LITE VID HOVRING */
+/* BILDEN ZOOMAR VID HOVRING */
 .news-grid .wp-block-image {
     overflow: hidden;
 }
@@ -1195,7 +1195,10 @@ body:has(.news-hero) .site-header .main-navigation ul {
 /* MOBIL */
 @media (max-width: 700px) {
     body:has(.news-hero) .site-header {
-        padding: 25px 8% !important;
+        height: 76px !important;
+        min-height: 76px !important;
+        max-height: 76px !important;
+        padding: 0 8% !important;
     }
 
     .news-hero {
@@ -1229,11 +1232,14 @@ body:has(.news-hero) .site-header .main-navigation ul {
     .news-grid {
         display: flex;
         flex-direction: column;
-        padding: 15px 22px 60px;
+        width: 92vw;
+        margin-left: calc(50% - 46vw);
+        padding: 15px 0 60px;
         gap: 30px;
     }
 
     .news-grid > .wp-block-column {
+        flex: 1 1 auto;
         width: 100%;
         padding: 18px;
     }
