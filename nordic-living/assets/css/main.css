@@ -1320,19 +1320,27 @@ body.single-post main.single-post {
 }
 
 /* Utvald bild */
+.single-post article figure.wp-block-post-featured-image,
+.single-post article .wp-post-image,
 .single-post article > img {
     display: block;
     width: 100%;
     height: auto;
     max-height: 550px;
     object-fit: cover;
-    margin: 0;
+    margin-bottom: 0 !important;
 }
 
-/* Brödtext – extra avstånd efter bilden */
-.single-post .post-content {
+/* Brödtext – avstånd ovanför första stycket */
+.single-post article .post-content {
+    display: flow-root;
     max-width: 760px;
-    margin: 60px auto 0 !important;
+    margin: 0 auto !important;
+    padding-top: 60px !important;
+}
+
+.single-post article .post-content > p:first-child {
+    margin-top: 0 !important;
 }
 
 .single-post .post-content p {
@@ -1359,8 +1367,8 @@ body.single-post main.single-post {
         font-size: 38px;
     }
 
-    .single-post .post-content {
-        margin-top: 40px !important;
+    .single-post article .post-content {
+        padding-top: 40px !important;
     }
 
     .single-post .post-content p {
