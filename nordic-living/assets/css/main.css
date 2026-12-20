@@ -1693,3 +1693,16 @@ body.page-id-13 .contact-form-section input[type="submit"]:hover {
     }
 }
 
+body.page-id-13 .contact-form-section
+#wpforms-50-field_6_1 {
+    appearance: auto !important;
+    -webkit-appearance: checkbox !important;
+    width: 18px !important;
+    height: 18px !important;
+    min-width: 18px !important;
+    min-height: 18px !important;
+    margin: 3px 8px 0 0 !important;
+    padding: 0 !important;
+    position: static !important;
+    opacity: 1 !important;
+}
