@@ -1463,33 +1463,117 @@ body.page-id-13 .contact-hero p:last-child {
     line-height: 1.8;
 }
 
+
 /* =====================================
-   KONTAKTUPPGIFTER OCH FORMULÄR – TEST
+   KONTAKTSIDA – NORDIC LIVING
 ===================================== */
 
-/* YTTRE RAD */
+body.page-id-13 {
+    background-color: #ffffff;
+}
+
+/* HUVUDINNEHÅLL */
+body.page-id-13 main.page-content {
+    display: flow-root;
+    width: 100%;
+    max-width: none;
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: #ffffff;
+}
+
+/* DÖLJ AUTOMATISK SIDRUBRIK */
+body.page-id-13 main.page-content > h1:first-child,
+body.page-id-13 main.page-content > .wp-block-post-title,
+body.page-id-13 .entry-title {
+    display: none !important;
+}
+
+/* =====================================
+   HEADER – SAMMA HÖJD SOM ÖVRIGA SIDOR
+===================================== */
+
+body.page-id-13 .site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 25px 8%;
+    margin: 0;
+    background-color: #ffffff;
+}
+
+/* =====================================
+   INTRODUKTION – FULL BREDD
+===================================== */
+
+body.page-id-13 .contact-hero {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    position: relative;
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    padding: 85px 12% 110px;
+    background-color: #e9e4da;
+}
+
+body.page-id-13 .contact-hero p:first-child {
+    margin: 0 0 25px;
+    color: #77776e;
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+body.page-id-13 .contact-hero h1 {
+    margin: 0 0 30px;
+    color: #343c32;
+    font-size: clamp(52px, 5.5vw, 72px);
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+body.page-id-13 .contact-hero p:last-child {
+    max-width: 750px;
+    margin: 0;
+    color: #55574f;
+    font-size: 21px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   KONTAKTUPPGIFTER OCH FORMULÄR
+===================================== */
+
+/* HELA SEKTIONEN – NÄSTAN FULL SIDBREDD */
+
 body.page-id-13 .contact-section {
     display: flex !important;
     flex-direction: row !important;
     align-items: stretch;
-    gap: 35px;
+    gap: 45px;
     box-sizing: border-box;
-    width: 100%;
-    max-width: none;
-    margin: 0 !important;
-    padding: 90px 3% 120px;
-    background-color: red !important;
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: 0 !important;
+    padding: 85px 5% 110px;
+    background-color: #ffffff;
 }
 
 /* VÄNSTER DEL – KONTAKTUPPGIFTER */
+
 body.page-id-13 .contact-section .contact-details {
     display: block !important;
-    flex: 0 0 42% !important;
-    width: 42% !important;
+    flex: 0 0 40% !important;
+    width: 40% !important;
     min-width: 0;
     box-sizing: border-box;
-    padding: 35px 20px 35px 0;
-    background-color: red !important;
+    padding: 25px 15px 35px 0;
+    background-color: #ffffff;
 }
 
 body.page-id-13 .contact-details p:first-child {
@@ -1528,15 +1612,16 @@ body.page-id-13 .contact-details a {
 }
 
 /* HÖGER DEL – FORMULÄR */
+
 body.page-id-13 .contact-section .contact-form-section {
     display: block !important;
-    flex: 1 1 58% !important;
-    width: 58% !important;
+    flex: 1 1 0 !important;
+    width: auto !important;
     min-width: 0;
-    min-height: 900px;
     box-sizing: border-box;
+    min-height: 900px;
     padding: 55px 6%;
-    background-color: red !important;
+    background-color: #e9e4da;
 }
 
 body.page-id-13 .contact-form-section h2 {
@@ -1549,6 +1634,7 @@ body.page-id-13 .contact-form-section h2 {
 
 body.page-id-13 .contact-form-section .wpforms-container {
     width: 100%;
+    max-width: none;
     margin: 0;
 }
 
@@ -1595,11 +1681,32 @@ body.page-id-13 .contact-form-section .wpforms-submit:hover {
     background-color: #59634f;
 }
 
-/* MOBIL */
+/* =====================================
+   MOBIL
+===================================== */
+
 @media (max-width: 800px) {
+
+    body.page-id-13 .site-header {
+        padding: 20px 6%;
+    }
+
+    body.page-id-13 .contact-hero {
+        padding: 60px 25px 75px;
+    }
+
+    body.page-id-13 .contact-hero h1 {
+        font-size: 48px;
+    }
+
+    body.page-id-13 .contact-hero p:last-child {
+        font-size: 18px;
+    }
+
     body.page-id-13 .contact-section {
         flex-direction: column !important;
         gap: 35px;
+        width: 100%;
         padding: 35px 22px 65px;
     }
 
