@@ -1471,7 +1471,7 @@ body.page-id-13 {
     background-color: #ffffff;
 }
 
-body.page-id-13 main.page-content {
+body.page-id-13 main.contact-page {
     box-sizing: border-box;
     width: 100%;
     max-width: none;
@@ -1480,17 +1480,7 @@ body.page-id-13 main.page-content {
     background-color: #ffffff;
 }
 
-/* Dölj automatiska sidtiteln Kontakt */
-body.page-id-13 main.page-content > h1,
-body.page-id-13 main.page-content > .wp-block-post-title,
-body.page-id-13 .wp-block-post-title,
-body.page-id-13 .entry-title,
-body.page-id-13 .entry-header,
-body.page-id-13 .page-header {
-    display: none !important;
-}
-
-/* Header och meny – minska höjden */
+/* HEADER OCH MENY */
 body.page-id-13 .site-header {
     display: flex;
     justify-content: space-between;
@@ -1564,7 +1554,7 @@ body.page-id-13 .contact-details {
     background-color: #ffffff;
 }
 
-/* H2 och H3 – feta och svarta */
+/* H2 OCH H3 – FETA OCH SVARTA */
 body.page-id-13 .contact-details h2,
 body.page-id-13 .contact-details h3 {
     color: #000000 !important;
@@ -1594,13 +1584,13 @@ body.page-id-13 .contact-details a {
     text-decoration: underline;
 }
 
-/* FORMULÄR – behåll vänsterkant, minska från höger */
+/* FORMULÄR – MINDRE BREDD FRÅN HÖGER */
 body.page-id-13 .contact-form-section {
     flex: 1 1 0;
     width: auto;
     min-width: 0;
     min-height: 900px;
-    margin-right: 35px;
+    margin-right: 65px;
     padding: 55px 6%;
     background-color: #e9e4da;
 }
@@ -1612,7 +1602,7 @@ body.page-id-13 .contact-form-section h2 {
     margin: 0 0 30px;
 }
 
-/* WPForms */
+/* WPFORMS */
 body.page-id-13 .contact-form-section .wpforms-container {
     width: 100%;
     max-width: none;
