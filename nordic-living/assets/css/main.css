@@ -1453,6 +1453,31 @@ body.page-id-13 .contact-hero p:last-child {
 }
 
 
+
+/* =====================================
+   KONTAKTSIDA – NEDRE DELEN OCH HEADER
+===================================== */
+
+/* HEADER – SAMMA HÖJD SOM ÖVRIGA SIDOR */
+body.page-id-13 header.site-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 25px 8% !important;
+    margin: 0 !important;
+    background-color: #ffffff !important;
+}
+
+body.page-id-13 header.site-header .site-logo,
+body.page-id-13 header.site-header .main-navigation {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
 /* =====================================
    NEDRE DELEN – KONTAKTUPPGIFTER OCH FORMULÄR
 ===================================== */
@@ -1681,3 +1706,4 @@ body.page-id-13 .contact-form-section
     content: none !important;
     display: none !important;
 }
+
