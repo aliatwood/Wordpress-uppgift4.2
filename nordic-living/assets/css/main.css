@@ -1463,18 +1463,16 @@ body.page-id-13 .contact-hero p:last-child {
     line-height: 1.8;
 }
 
-
-/* =====================================
-   KONTAKTSIDA – NORDIC LIVING
-===================================== */
+/* =========================================
+   KONTAKTSIDA
+========================================= */
 
 body.page-id-13 {
     background-color: #ffffff;
 }
 
-/* HUVUDINNEHÅLL */
 body.page-id-13 main.page-content {
-    display: flow-root;
+    box-sizing: border-box;
     width: 100%;
     max-width: none;
     margin: 0 !important;
@@ -1482,32 +1480,28 @@ body.page-id-13 main.page-content {
     background-color: #ffffff;
 }
 
-/* DÖLJ AUTOMATISK SIDRUBRIK */
-body.page-id-13 main.page-content > h1:first-child,
-body.page-id-13 main.page-content > .wp-block-post-title,
+/* Dölj automatiska sidtiteln Kontakt */
+body.page-id-13 main.page-content > h1,
+body.page-id-13 .wp-block-post-title,
 body.page-id-13 .entry-title {
     display: none !important;
 }
 
-/* =====================================
-   HEADER – SAMMA HÖJD SOM ÖVRIGA SIDOR
-===================================== */
-
+/* Header */
 body.page-id-13 .site-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     box-sizing: border-box;
     width: 100%;
+    min-height: 0;
+    height: auto;
     padding: 25px 8%;
     margin: 0;
     background-color: #ffffff;
 }
 
-/* =====================================
-   INTRODUKTION – FULL BREDD
-===================================== */
-
+/* INTRO */
 body.page-id-13 .contact-hero {
     display: flex;
     flex-direction: column;
@@ -1516,7 +1510,7 @@ body.page-id-13 .contact-hero {
     width: 100vw !important;
     max-width: none !important;
     margin-left: calc(50% - 50vw) !important;
-    padding: 85px 12% 110px;
+    padding: 85px 18% 110px;
     background-color: #e9e4da;
 }
 
@@ -1531,7 +1525,7 @@ body.page-id-13 .contact-hero p:first-child {
 body.page-id-13 .contact-hero h1 {
     margin: 0 0 30px;
     color: #343c32;
-    font-size: clamp(52px, 5.5vw, 72px);
+    font-size: clamp(58px, 6.5vw, 85px);
     font-weight: 400;
     line-height: 1.1;
 }
@@ -1544,109 +1538,85 @@ body.page-id-13 .contact-hero p:last-child {
     line-height: 1.8;
 }
 
-/* =====================================
-   KONTAKTUPPGIFTER OCH FORMULÄR
-===================================== */
-
-/* HELA SEKTIONEN – NÄSTAN FULL SIDBREDD */
-
+/* NEDRE DELEN – KONTAKTUPPGIFTER OCH FORMULÄR */
 body.page-id-13 .contact-section {
     display: flex !important;
     flex-direction: row !important;
-    align-items: stretch;
-    gap: 45px;
+    align-items: flex-start;
+    gap: 65px;
     box-sizing: border-box;
-    width: 100vw !important;
-    max-width: none !important;
-    margin-left: calc(50% - 50vw) !important;
-    margin-right: 0 !important;
-    padding: 85px 5% 110px;
+    width: 90%;
+    max-width: 1450px;
+    margin: 0 auto !important;
+    padding: 75px 0 100px;
     background-color: #ffffff;
 }
 
-/* VÄNSTER DEL – KONTAKTUPPGIFTER */
-
-body.page-id-13 .contact-section .contact-details {
-    display: block !important;
-    flex: 0 0 40% !important;
-    width: 40% !important;
+/* KONTAKTUPPGIFTER */
+body.page-id-13 .contact-details {
+    flex: 0 0 35%;
+    width: 35%;
     min-width: 0;
-    box-sizing: border-box;
-    padding: 25px 15px 35px 0;
+    padding: 25px 10px 35px 0;
     background-color: #ffffff;
-}
-
-body.page-id-13 .contact-details p:first-child {
-    margin: 0 0 25px;
-    color: #77776e;
-    font-size: 17px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
 }
 
 body.page-id-13 .contact-details h2 {
-    margin: 0 0 28px;
     color: #343c32;
-    font-size: 42px;
+    font-size: 36px;
     font-weight: 400;
     line-height: 1.2;
+    margin: 0 0 25px;
 }
 
 body.page-id-13 .contact-details h3 {
-    margin: 35px 0 10px;
     color: #343c32;
-    font-size: 23px;
-    font-weight: 600;
+    font-size: 21px;
+    font-weight: 500;
+    margin: 30px 0 10px;
 }
 
 body.page-id-13 .contact-details p {
-    margin: 0 0 10px;
     color: #55574f;
-    font-size: 19px;
+    font-size: 18px;
     line-height: 1.8;
+    margin: 0 0 12px;
 }
 
 body.page-id-13 .contact-details a {
-    color: #55574f;
-    text-decoration: none;
+    color: #343c32;
+    text-decoration: underline;
 }
 
-/* HÖGER DEL – FORMULÄR */
-
-body.page-id-13 .contact-section .contact-form-section {
-    display: block !important;
-    flex: 1 1 0 !important;
-    width: auto !important;
+/* FORMULÄRDEL */
+body.page-id-13 .contact-form-section {
+    flex: 1 1 0;
+    width: auto;
     min-width: 0;
-    box-sizing: border-box;
-    min-height: 900px;
-    padding: 55px 6%;
+    min-height: 0;
+    padding: 45px 5%;
     background-color: #e9e4da;
 }
 
 body.page-id-13 .contact-form-section h2 {
-    margin: 0 0 35px;
     color: #343c32;
-    font-size: 42px;
+    font-size: 36px;
     font-weight: 400;
-    line-height: 1.2;
+    margin: 0 0 30px;
 }
 
+/* WPForms */
 body.page-id-13 .contact-form-section .wpforms-container {
     width: 100%;
     max-width: none;
     margin: 0;
 }
 
-body.page-id-13 .contact-form-section .wpforms-field {
-    padding: 0 0 24px;
-}
-
 body.page-id-13 .contact-form-section .wpforms-field-label {
-    margin-bottom: 10px;
     color: #343c32;
-    font-size: 17px;
-    font-weight: 600;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 9px;
 }
 
 body.page-id-13 .contact-form-section input,
@@ -1654,49 +1624,47 @@ body.page-id-13 .contact-form-section textarea,
 body.page-id-13 .contact-form-section select {
     box-sizing: border-box;
     width: 100%;
-    max-width: 100%;
-    padding: 17px;
-    border: 1px solid #d5d1c8;
-    border-radius: 0;
-    background-color: #f7f6f2;
+    padding: 14px 16px;
+    border: 1px solid #c9c4b9;
+    border-radius: 2px;
+    background-color: #ffffff;
     color: #343c32;
-    font-size: 17px;
+    font-size: 16px;
 }
 
 body.page-id-13 .contact-form-section textarea {
-    min-height: 170px;
+    min-height: 160px;
 }
 
-body.page-id-13 .contact-form-section .wpforms-submit {
-    padding: 18px 35px;
+body.page-id-13 .contact-form-section button[type="submit"],
+body.page-id-13 .contact-form-section input[type="submit"] {
+    padding: 15px 32px;
     border: none;
-    border-radius: 0;
+    border-radius: 2px;
     background-color: #343c32;
     color: #ffffff;
-    font-size: 17px;
+    font-size: 16px;
     cursor: pointer;
 }
 
-body.page-id-13 .contact-form-section .wpforms-submit:hover {
+body.page-id-13 .contact-form-section button[type="submit"]:hover,
+body.page-id-13 .contact-form-section input[type="submit"]:hover {
     background-color: #59634f;
 }
 
-/* =====================================
-   MOBIL
-===================================== */
-
-@media (max-width: 800px) {
+/* MOBIL */
+@media (max-width: 700px) {
 
     body.page-id-13 .site-header {
-        padding: 20px 6%;
+        padding: 20px 22px;
     }
 
     body.page-id-13 .contact-hero {
-        padding: 60px 25px 75px;
+        padding: 60px 30px 75px;
     }
 
     body.page-id-13 .contact-hero h1 {
-        font-size: 48px;
+        font-size: 46px;
     }
 
     body.page-id-13 .contact-hero p:last-child {
@@ -1705,39 +1673,20 @@ body.page-id-13 .contact-form-section .wpforms-submit:hover {
 
     body.page-id-13 .contact-section {
         flex-direction: column !important;
-        gap: 35px;
         width: 100%;
-        padding: 35px 22px 65px;
+        gap: 35px;
+        padding: 40px 22px 65px;
     }
 
-    body.page-id-13 .contact-section .contact-details,
-    body.page-id-13 .contact-section .contact-form-section {
-        flex: 1 1 auto !important;
-        width: 100% !important;
-    }
-
-    body.page-id-13 .contact-details {
+    body.page-id-13 .contact-details,
+    body.page-id-13 .contact-form-section {
+        width: 100%;
+        flex: 1 1 auto;
         padding: 25px 0;
     }
 
-    body.page-id-13 .contact-details h2 {
-        font-size: 36px;
-    }
-
-    body.page-id-13 .contact-details h3 {
-        font-size: 21px;
-    }
-
-    body.page-id-13 .contact-details p {
-        font-size: 17px;
-    }
-
-    body.page-id-13 .contact-form-section {
-        min-height: auto;
-        padding: 35px 25px;
-    }
-
+    body.page-id-13 .contact-details h2,
     body.page-id-13 .contact-form-section h2 {
-        font-size: 34px;
+        font-size: 30px;
     }
 }
